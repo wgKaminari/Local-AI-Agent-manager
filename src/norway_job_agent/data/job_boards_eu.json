@@ -1,0 +1,530 @@
+[
+ {
+  "id": "eu-eures",
+  "name": "EURES",
+  "url": "https://europa.eu/eures/portal/jv-se/home",
+  "careers_url": "https://europa.eu/eures/portal/jv-se/home",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "public employment service",
+  "access_mode": "manual",
+  "source": null,
+  "note": "The EU's official job mobility portal: vacancies from the public employment services of EU and EEA countries. Search, then apply on the linked employer or service site. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://europa.eu/eures/portal/jv-se/home"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-eurotechjobs",
+  "name": "EuroTechJobs",
+  "url": "https://www.eurotechjobs.com/",
+  "careers_url": "https://www.eurotechjobs.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "category": "technology job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Technology jobs across Europe, often English-speaking roles. Open a search or import a vacancy by URL. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.eurotechjobs.com/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-landing-jobs",
+  "name": "Landing.jobs",
+  "url": "https://landing.jobs/",
+  "careers_url": "https://landing.jobs/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "category": "technology job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Tech jobs in Portugal and across Europe, including relocation and remote roles. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://landing.jobs/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-jobicy",
+  "name": "Jobicy",
+  "url": "https://jobicy.com/",
+  "careers_url": "https://jobicy.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "category": "remote job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Remote jobs by region. Its public feed is searched automatically under Settings & activity → Job sites; this entry opens the site. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://jobicy.com/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-relocate-me",
+  "name": "Relocate.me",
+  "url": "https://relocate.me/",
+  "careers_url": "https://relocate.me/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "relocation job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Tech jobs in Europe with relocation support. Check visa and relocation terms per vacancy. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://relocate.me/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-welcome-to-the-jungle",
+  "name": "Welcome to the Jungle",
+  "url": "https://www.welcometothejungle.com/en",
+  "careers_url": "https://www.welcometothejungle.com/en",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Company profiles and jobs in France, Spain, the UK and other European countries (formerly also Otta). Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.welcometothejungle.com/en"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-totaljobs",
+  "name": "Totaljobs",
+  "url": "https://www.totaljobs.com/",
+  "careers_url": "https://www.totaljobs.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Large UK job board. Save searches as email alerts and import them through Job alerts. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.totaljobs.com/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-justjoin-it",
+  "name": "Just Join IT",
+  "url": "https://justjoin.it/",
+  "careers_url": "https://justjoin.it/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "category": "technology job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Large Polish IT job board with salary ranges on most adverts. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://justjoin.it/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-nofluffjobs",
+  "name": "No Fluff Jobs",
+  "url": "https://nofluffjobs.com/",
+  "careers_url": "https://nofluffjobs.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "category": "technology job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "IT jobs in Poland and Central Europe with mandatory salary ranges. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://nofluffjobs.com/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-pracuj",
+  "name": "Pracuj.pl",
+  "url": "https://www.pracuj.pl/",
+  "careers_url": "https://www.pracuj.pl/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Poland's largest general job board. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.pracuj.pl/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-jobs-ch",
+  "name": "jobs.ch",
+  "url": "https://www.jobs.ch/en/",
+  "careers_url": "https://www.jobs.ch/en/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Switzerland's largest job board. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.jobs.ch/en/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-karriere-at",
+  "name": "karriere.at",
+  "url": "https://www.karriere.at/",
+  "careers_url": "https://www.karriere.at/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Large Austrian job board. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.karriere.at/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-platsbanken",
+  "name": "Platsbanken (Arbetsförmedlingen)",
+  "url": "https://arbetsformedlingen.se/platsbanken/",
+  "careers_url": "https://arbetsformedlingen.se/platsbanken/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "public employment service",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Sweden's public employment service job bank. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://arbetsformedlingen.se/platsbanken/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-jobindex",
+  "name": "Jobindex",
+  "url": "https://www.jobindex.dk/",
+  "careers_url": "https://www.jobindex.dk/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Denmark's largest job board. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.jobindex.dk/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-duunitori",
+  "name": "Duunitori",
+  "url": "https://duunitori.fi/",
+  "careers_url": "https://duunitori.fi/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Large Finnish job board. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://duunitori.fi/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-irishjobs",
+  "name": "IrishJobs.ie",
+  "url": "https://www.irishjobs.ie/",
+  "careers_url": "https://www.irishjobs.ie/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Large Irish job board. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.irishjobs.ie/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-berlin-startup-jobs",
+  "name": "Berlin Startup Jobs",
+  "url": "https://www.berlinstartupjobs.com/",
+  "careers_url": "https://www.berlinstartupjobs.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "category": "startup job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "English-speaking startup jobs in Berlin. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.berlinstartupjobs.com/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-wellfound",
+  "name": "Wellfound",
+  "url": "https://wellfound.com/jobs",
+  "careers_url": "https://wellfound.com/jobs",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "category": "startup job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Startup jobs worldwide, including Europe; needs an account to apply. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://wellfound.com/jobs"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-working-nomads",
+  "name": "Working Nomads",
+  "url": "https://www.workingnomads.com/jobs",
+  "careers_url": "https://www.workingnomads.com/jobs",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "category": "remote job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Curated remote jobs; filter by region. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.workingnomads.com/jobs"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-linkedin-europe",
+  "name": "LinkedIn Jobs",
+  "url": "https://www.linkedin.com/jobs/",
+  "careers_url": "https://www.linkedin.com/jobs/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "professional network",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Use LinkedIn job alerts for European searches and import them through Job alerts, or enable the opt-in LinkedIn public search. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.linkedin.com/jobs/"
+   ],
+   "detail": "Official website responded on 2026-12-08 and was reviewed for source identity and scope. Curated shortlist, not a traffic ranking. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-indeed-uk",
+  "name": "Indeed UK",
+  "url": "https://www.indeed.co.uk/",
+  "careers_url": "https://www.indeed.co.uk/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Blocks automated visitors; use its email alerts through Job alerts. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "access_limited",
+   "evidence_urls": [
+    "https://www.indeed.co.uk/"
+   ],
+   "detail": "The website refused automated visitors on 2026-12-08 (HTTP 403). Listed for manual use and email alerts only."
+  }
+ },
+ {
+  "id": "eu-reed",
+  "name": "Reed",
+  "url": "https://www.reed.co.uk/",
+  "careers_url": "https://www.reed.co.uk/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "multiple sectors"
+  ],
+  "category": "job board",
+  "access_mode": "manual",
+  "source": null,
+  "note": "Large UK job board; blocks automated visitors. Use its email alerts through Job alerts. Applications and questionnaires remain on the original website.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "access_limited",
+   "evidence_urls": [
+    "https://www.reed.co.uk/"
+   ],
+   "detail": "The website refused automated visitors on 2026-12-08 (HTTP 403). Listed for manual use and email alerts only."
+  }
+ }
+]

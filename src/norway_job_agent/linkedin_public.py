@@ -27,7 +27,7 @@ PAUSE_SECONDS = 5.0
 PAGES_PER_QUERY = 2
 MAX_REQUESTS_PER_RUN = 24
 COOLDOWN = timedelta(hours=1)
-_COUNTRY_LOCATIONS = {"NO": "Norway", "US": "United States", "DE": "Germany", "UA": "Ukraine"}
+_COUNTRY_LOCATIONS = {"NO": "Norway", "US": "United States", "DE": "Germany", "UA": "Ukraine", "EU": "European Union"}
 
 
 def _cooldown_message(state: dict) -> str | None:

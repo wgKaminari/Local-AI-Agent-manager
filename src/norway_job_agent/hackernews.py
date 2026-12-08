@@ -32,10 +32,14 @@ _ON_SITE = re.compile(r"\b(?:on-?site|hybrid|in[- ]office|in[- ]person)\b", re.I
 # countries; country names count wherever they appear in a place.
 _NAMED = (("US", re.compile(r"(?<![\w.])(?:US|USA|U\.S\.A?\.?|United States|NYC|SF|Bay Area)(?!\w)")),
           ("DE", re.compile(r"\b(?:Germany|Deutschland)\b", re.I)), ("NO", re.compile(r"\b(?:Norway|Norge)\b", re.I)),
-          ("UA", re.compile(r"\b(?:Ukraine)\b", re.I)))
+          ("UA", re.compile(r"\b(?:Ukraine)\b", re.I)),
+          ("EU", re.compile(r"\b(?:UK|United Kingdom|London|Ireland|Dublin|Netherlands|Amsterdam|France|Paris|Spain|"
+                            r"Madrid|Barcelona|Portugal|Lisbon|Sweden|Stockholm|Denmark|Copenhagen|Finland|Helsinki|"
+                            r"Switzerland|Zurich|Zürich|Austria|Vienna|Poland|Warsaw|Krakow|Czechia|Prague|Italy|Milan|"
+                            r"Belgium|Brussels|Estonia|Tallinn|Lithuania|Vilnius|Latvia|Riga|Romania|Bucharest)\b")))
 _REGIONS = (
-    (re.compile(r"\b(?:worldwide|anywhere|global)\b", re.I), ("NO", "US", "DE", "UA")),
-    (re.compile(r"\b(?:europe|emea|eu|eea)\b", re.I), ("NO", "DE", "UA")),
+    (re.compile(r"\b(?:worldwide|anywhere|global)\b", re.I), ("NO", "US", "DE", "UA", "EU")),
+    (re.compile(r"\b(?:europe|emea|eu|eea)\b", re.I), ("NO", "DE", "UA", "EU")),
     (re.compile(r"\b(?:americas|north america)\b", re.I), ("US",)),
 )
 _TYPES = (("Internship", r"\bintern(?:ship)?s?\b"), ("Contract", r"\bcontract(?:or)?\b"),
@@ -119,7 +123,7 @@ def parse_post(item, now: datetime) -> dict | None:
     # everywhere. "Onsite + part remote" without a place stays unplaced.
     unrestricted = not codes and remote and not named_elsewhere and not any(_ON_SITE.search(place) for place in places)
     if unrestricted:
-        codes = ["NO", "US", "DE", "UA"]
+        codes = ["NO", "US", "DE", "UA", "EU"]
     codes = list(dict.fromkeys(codes))
     if not codes:
         return None

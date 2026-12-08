@@ -1,6 +1,6 @@
 # Personal Job Agent
 
-A private **Python desktop application** for Windows and Linux for discovering vacancies in Norway, the USA, Germany and Ukraine, organizing opportunities, and preparing application answers and cover letters. It opens in its own desktop window with a locally packaged interface; your profile, database and drafts stay on your computer.
+A private **Python desktop application** for Windows and Linux for discovering vacancies in Norway, the rest of Europe, the USA, Germany and Ukraine, organizing opportunities, and preparing application answers and cover letters, by hand or with auto-apply rules. It opens in its own desktop window with a locally packaged interface; your profile, database and drafts stay on your computer.
 
 ## Install (Windows)
 
@@ -66,6 +66,23 @@ Editing buffers stay with you between pages and vacancies. Save versions before 
 
 Use **J** and **K** to move through opportunities, **/** or **Ctrl F** to search, **Ctrl K** for Quick actions, **Ctrl S** to save the current editor, **Ctrl Shift L** to switch light/dark appearance, and **Ctrl B** to show or hide the side panel. Drag the edge between the list and the details to resize them (double-click resets it). The interface uses the bundled Geist typeface (SIL Open Font License, in `web/fonts`). The Help control lists these shortcuts. The redesign includes both themes, semantic form controls, keyboard navigation and responsive reading/editor layouts. Read the [UI/UX research](docs/ui-ux-research.md) for design references and validation targets.
 
+## Auto-apply
+
+**Auto-apply** (in the side panel) lets your rules pick vacancies and your AI prepare them. Set the rules once: lowest match %, regions, stages, experience (fits, stretch, above), how recently it was posted, remote only, titles to include or skip, companies to skip, and how many to prepare per run. **Preview matches** shows what the rules pick now; **Run now** prepares them, and with **Run after every refresh** on, every **Find opportunities** ends with a run.
+
+For each picked vacancy the app writes a cover letter and, when the employer's questions can be read, drafts the answers, using only your saved profile facts (the same writer, checks and retries as by hand: your local model or your own cloud key). The vacancy then waits under **Ready to send**, or **Needs your input** when a question needs your own decision (visa, salary, consent, uploads). Open it to check everything, then use **Review & send** or the employer's site, and choose **I sent it**.
+
+Two modes:
+
+- **Prepare only** (default): nothing is ever sent.
+- **Prepare and send simple forms automatically**: additionally submits, without a review step, the applications the guarded browser delivery supports (a native HTML form on a public HTTPS page, every required question answered, no upload or personal-decision question), at most your daily limit (5 by default). Applicant systems (Greenhouse, Lever, Workday, LinkedIn), logins and CAPTCHAs always wait for you. Each attempt is recorded in the delivery history and never retried, and counts as *submitted, unconfirmed* until the employer confirms. This mode needs the optional Playwright runtime (see Reviewed application delivery). AI can make mistakes under your name: keep your profile facts accurate.
+
+Stages are never changed for you. A vacancy whose preparation failed (for example because Ollama was not running) is retried once on the next run. Rules, the queue and an activity log are kept in `auto-apply.json` in your data folder.
+
+## Color styles
+
+**Settings & activity → Color style** offers eight styles, each in light and dark mode: Amber (the original), Ocean, Forest, Violet, Rose, Teal, Graphite (monochrome) and Nord (cool blue-grey surfaces). The choice is saved with your other appearance settings; **Ctrl Shift L** still switches light and dark.
+
 ## On your phone
 
 Job Agent also works on your phone, Android or iPhone, over your home Wi-Fi: the same features and the same data, laid out for a small screen with a bottom tab bar (Discover, For you, Saved, Applications, More). Your PC keeps doing the work (collection, the AI, Gmail, the database), so it must be on with Job Agent open. AI chat is under **More**.
@@ -78,9 +95,9 @@ Connecting Gmail, **Review & send** (the employer's form opens in a browser wind
 
 ## Features and coverage
 
-- **366 researched employer entries**: Norway 77, USA 154, Germany 116 and Ukraine 77. Some employers cover multiple countries.
+- **Researched employer entries** for Norway, the USA, Germany, Ukraine and Europe (67 European employers since 0.12.0). Some employers cover multiple countries.
 - **109 available automatic employer collectors** (80 USA, 48 Germany, 18 Norway, 21 Ukraine), plus **46 job-source directory entries**. Other career and job-board links support research, alerts and manual import; a directory listing does not enable scraping.
-- **Whole-market job sites**, searched for your saved searches and target roles on every refresh: NAV (Norway, complete local index), Bundesagentur für Arbeit and Arbeitnow (Germany), Djinni and DOU (Ukraine), Remotive, Remote OK and Himalayas (remote jobs), **US tech employers** (the career boards of about 330 US companies, from OpenAI, Anthropic and NVIDIA to Stripe and Capital One, each read at most once a day), **Hacker News: Who is hiring?** (the latest two monthly threads, mostly US and remote startups), **Adzuna** (adverts from across US job sites, your roles first and then its whole IT category; paste your own free key from developer.adzuna.com under **Settings & activity → Job sites**; about 72 requests a day, so the free monthly allowance lasts the month), and an opt-in LinkedIn public search. Djinni and DOU are read whole once a day through their job categories (their feeds show only the newest 100 or 25 jobs per search; DOU's pass continues over two refreshes). Switch each site on or off under **Settings & activity → Job sites**.
+- **Whole-market job sites**, searched for your saved searches and target roles on every refresh: NAV (Norway, complete local index), Bundesagentur für Arbeit and Arbeitnow (Germany), Djinni and DOU (Ukraine), Remotive, Remote OK and Himalayas (remote jobs), **Jobicy** (remote jobs for Europe and the USA), **European tech employers** (67 verified career boards of European tech companies such as Monzo, Wolt, Doctolib and Helsing, each read at most once a day), **US tech employers** (the career boards of about 330 US companies, from OpenAI, Anthropic and NVIDIA to Stripe and Capital One, each read at most once a day), **Hacker News: Who is hiring?** (the latest two monthly threads, mostly US and remote startups), **Adzuna** (adverts from across US job sites, your roles first and then its whole IT category; paste your own free key from developer.adzuna.com under **Settings & activity → Job sites**; about 72 requests a day, so the free monthly allowance lasts the month), and an opt-in LinkedIn public search. Djinni and DOU are read whole once a day through their job categories (their feeds show only the newest 100 or 25 jobs per search; DOU's pass continues over two refreshes). Switch each site on or off under **Settings & activity → Job sites**.
 - Employer boards: Greenhouse, Lever and Ashby, bounded Workday and public career sitemap scans, and individual public pages with `JobPosting` structured data.
 - **Source library** with country filters, coverage notes and separate labels for automatic collectors and career links. **Add visible collectors** applies to the filtered list. **Add all country collectors** adds the current catalog to an existing country configuration. The coverage panel separates available collectors, configured sources and successful/failed checks.
 - **Job alerts** with read-only Gmail access, editable review candidates, `.eml` import and email provenance. Candidates enter the database only after you select and import them. Alert emails the rules cannot read can be read by AI, which picks each vacancy's link from the email's own links.

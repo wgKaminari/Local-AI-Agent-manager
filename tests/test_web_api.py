@@ -250,7 +250,7 @@ class LocalApiTests(unittest.TestCase):
         profile = (self.path / "profile.json").read_bytes()
         settings = (self.path / "sources.json").read_bytes()
         response = self.request("PUT", "/api/appearance", json={"theme": "dark"})
-        self.assertEqual(response.get_json(), {"theme": "dark", "sidebar_visible": False, "quick_marks": ["applied", "rejected"], "sidebar": "auto", "list_width": None})
+        self.assertEqual(response.get_json(), {"theme": "dark", "sidebar_visible": False, "quick_marks": ["applied", "rejected"], "sidebar": "auto", "list_width": None, "palette": "amber"})
         self.assertEqual(self.request("GET", "/api/bootstrap").get_json()["appearance"], response.get_json())
         for value in ("unknown", [], None):
             self.assertEqual(self.request("PUT", "/api/appearance", json={"theme": value}).status_code, 400)
@@ -269,10 +269,29 @@ class LocalApiTests(unittest.TestCase):
             self.assertEqual(self.request("PUT", "/api/appearance", json=bad).status_code, 400)
         self.assertEqual(self.request("GET", "/api/appearance").get_json()["sidebar"], "collapsed")
 
+    def test_color_style_is_saved_without_changing_the_theme(self):
+        self.request("PUT", "/api/appearance", json={"theme": "dark"})
+        response = self.request("PUT", "/api/appearance", json={"palette": "nord"})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual((response.get_json()["palette"], response.get_json()["theme"]), ("nord", "dark"))
+        for bad in ("neon", None, 3):
+            self.assertEqual(self.request("PUT", "/api/appearance", json={"palette": bad}).status_code, 400)
+        self.assertEqual(self.request("GET", "/api/appearance").get_json()["palette"], "nord")
+
+    def test_auto_apply_settings_round_trip_and_refuse_bad_rules(self):
+        queue = self.request("GET", "/api/auto-apply").get_json()
+        self.assertFalse(queue["rules"]["enabled"])
+        rules = {**queue["rules"], "enabled": True, "min_score": 80, "countries": ["EU"], "title_include": ["Data Scientist"]}
+        saved = self.request("PUT", "/api/auto-apply", json=rules).get_json()
+        self.assertEqual((saved["rules"]["min_score"], saved["rules"]["countries"]), (80, ["EU"]))
+        self.assertEqual(self.request("PUT", "/api/auto-apply", json={"min_score": 500}).status_code, 400)
+        self.assertEqual(self.request("POST", "/api/auto-apply/preview", json=rules).status_code, 200)
+        self.assertEqual(self.request("POST", "/api/auto-apply/items/999", json={"status": "sent"}).status_code, 400)
+
     def test_corrupt_appearance_uses_usable_defaults(self):
         for content in ("broken json", "[]", '{"theme": "sepia", "sidebar_visible": "no"}'):
             (self.path / "appearance.json").write_text(content, encoding="utf-8")
-            self.assertEqual(self.request("GET", "/api/appearance").get_json(), {"theme": "light", "sidebar_visible": True, "quick_marks": ["applied", "rejected"], "sidebar": "auto", "list_width": None})
+            self.assertEqual(self.request("GET", "/api/appearance").get_json(), {"theme": "light", "sidebar_visible": True, "quick_marks": ["applied", "rejected"], "sidebar": "auto", "list_width": None, "palette": "amber"})
 
     def test_for_you_excludes_unwanted_terms(self):
         profile = service.read_profile(self.path)

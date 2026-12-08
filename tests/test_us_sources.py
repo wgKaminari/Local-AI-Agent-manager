@@ -96,7 +96,8 @@ class EmployerPackCollectionTests(unittest.TestCase):
         self.assertEqual([call["search_text"] for call in self.calls if call["type"] == "workday"], ["Data Scientist", "ML Engineer"])
         self.assertTrue(all(call["max_jobs"] == employer_pack.WORKDAY_JOBS for call in self.calls if call["type"] == "workday"))
         self.assertEqual({job["source_id"]: job["countries"] for job in run.jobs},
-                         {"acme:1": ["US"], "acme:2": ["DE"], "bigco:External:Data Scientist": ["US"], "bigco:External:ML Engineer": ["US"]})
+                         {"acme:1": ["US"], "acme:2": ["DE"], "acme:3": ["EU"], "bigco:External:Data Scientist": ["US"],
+                          "bigco:External:ML Engineer": ["US"]})
         self.assertEqual(run.snapshots, [("greenhouse", "acme:", ["acme:1", "acme:2", "acme:3"])])
         self.assertEqual(run.errors, ["Lamp: Could not download from api.lever.co; check connectivity or try again later."])
         report = run.report()
@@ -200,10 +201,12 @@ class HackerNewsTests(unittest.TestCase):
         cases = {
             "Snout | Multiple Engineering Roles | Remote US or Ontario, Canada": ["US"],
             "PAGNOS | Cloud Engineer | REMOTE (Germany) | Full-time": ["DE"],
-            "Mainmatter (https:&#x2F;&#x2F;mainmatter.com) | Lead Rust Engineer | REMOTE (EU)": ["NO", "DE", "UA"],
-            "Fastly | Software Engineers | US, UK, EU, APAC ONSITE PREFERRED": ["US", "NO", "DE", "UA"],
+            "Mainmatter (https:&#x2F;&#x2F;mainmatter.com) | Lead Rust Engineer | REMOTE (EU)": ["NO", "DE", "UA", "EU"],
+            "Fastly | Software Engineers | US, UK, EU, APAC ONSITE PREFERRED": ["US", "NO", "DE", "UA", "EU"],
             "Starbridge | Senior Product Engineer | NYC or Remote": ["US"],
-            "Flexibits | Android Engineer | Remote": ["NO", "US", "DE", "UA"],
+            "Flexibits | Android Engineer | Remote": ["NO", "US", "DE", "UA", "EU"],
+            "Neon | DevOps Engineer | Utrecht, The Netherlands | HYBRID": ["EU"],
+            "Acme | Engineer | London, UK | REMOTE": ["EU"],
         }
         for header, countries in cases.items():
             with self.subTest(header=header):
@@ -213,9 +216,9 @@ class HackerNewsTests(unittest.TestCase):
         self.assertEqual(self.parse("Flexibits | Android Engineer | Remote")["raw_json"]["remote_eligibility"], "Not stated")
 
     def test_posts_outside_supported_countries_or_old_ones_are_skipped(self):
-        for header in ("Neon | DevOps Engineer | Utrecht, The Netherlands | HYBRID",
+        for header in ("Neon | DevOps Engineer | Toronto, Canada | HYBRID",
                        "OpenRent | Multiple roles | ONSITE+PART REMOTE",
-                       "Acme | Engineer | London, UK | REMOTE",
+                       "Acme | Engineer | Sydney, Australia | REMOTE",
                        "Just a question about hiring"):
             with self.subTest(header=header):
                 self.assertIsNone(self.parse(header))
@@ -228,7 +231,7 @@ class HackerNewsTests(unittest.TestCase):
                             {"objectID": "2", "title": "Ask HN: Who is hiring? (October 2026)"},
                             {"objectID": "1", "title": "Ask HN: Who is hiring? (September 2026)"},
                             {"objectID": "0", "title": "Ask HN: Who is hiring? (August 2026)"}]}
-        items = {"2": {"children": [post(11, "Acme | Data Scientist | Remote (US)"), post(12, "Neon | Engineer | Utrecht, The Netherlands")]},
+        items = {"2": {"children": [post(11, "Acme | Data Scientist | Remote (US)"), post(12, "Neon | Engineer | Toronto, Canada")]},
                  "1": {"children": [post(11, "Acme | Data Scientist | Remote (US)"), post(13, "Beta | ML Engineer | Berlin, Germany")]}}
         requested = []
 

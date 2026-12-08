@@ -304,8 +304,12 @@ def select_rows(store: JobStore, *, query: str = "", status: str = "", country: 
     if country == "unknown":
         where.append("m.countries = ','")
     elif country:
-        params["country"] = f"%,{country},%"
-        where.append("m.countries LIKE :country")
+        # A region (Europe) also lists the markets inside it (Norway, Germany).
+        from .countries import REGION_MEMBERS
+        members = REGION_MEMBERS.get(country, (country,))
+        for index, code in enumerate(members):
+            params[f"country{index}"] = f"%,{code},%"
+        where.append("(" + " OR ".join(f"m.countries LIKE :country{index}" for index in range(len(members))) + ")")
     if status:
         # One stage, or several separated by commas ("applied,rejected").
         wanted = list(dict.fromkeys(part for part in status.split(",") if part))

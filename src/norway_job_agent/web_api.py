@@ -20,7 +20,7 @@ from flask import Flask, g, jsonify, request, send_from_directory
 from werkzeug.exceptions import HTTPException
 from werkzeug.utils import secure_filename
 
-from . import cloud_ai, gmail, phone_access, runtime_setup, service
+from . import auto_apply, cloud_ai, gmail, phone_access, runtime_setup, service
 from .adzuna import key_status as adzuna_status
 from .browser_delivery import BrowserApplicationSession
 from .company_catalog import company_catalog, job_board_catalog
@@ -81,6 +81,8 @@ def _quick_marks(value):
 
 # The web workspace's side panel: "auto" folds it on narrow windows.
 SIDEBAR_MODES = ("auto", "collapsed", "expanded")
+# Color styles (see app.css); amber is the original look.
+PALETTES = ("amber", "ocean", "forest", "violet", "rose", "teal", "graphite", "nord")
 
 
 def _list_width_ok(value):
@@ -90,7 +92,7 @@ def _list_width_ok(value):
 def _appearance(data_dir):
     """Share the legacy desktop preference file without importing Tk widgets."""
     result = {"theme": "light", "sidebar_visible": True, "quick_marks": list(DEFAULT_QUICK_MARKS),
-              "sidebar": "auto", "list_width": None}
+              "sidebar": "auto", "list_width": None, "palette": "amber"}
     try:
         saved = json.loads((data_dir / "appearance.json").read_text(encoding="utf-8"))
         if isinstance(saved, dict):
@@ -102,6 +104,8 @@ def _appearance(data_dir):
                 result["sidebar"] = saved["sidebar"]
             if "list_width" in saved and _list_width_ok(saved["list_width"]):
                 result["list_width"] = saved["list_width"]
+            if saved.get("palette") in PALETTES:
+                result["palette"] = saved["palette"]
             try:
                 result["quick_marks"] = _quick_marks(saved.get("quick_marks", DEFAULT_QUICK_MARKS))
             except ValueError:
@@ -519,7 +523,7 @@ def create_app(data_dir: Path, token: str | None = None) -> Flask:
             if request.method == "PUT":
                 value = body()
                 theme = None
-                layout = {"quick_marks", "sidebar", "list_width"}
+                layout = {"quick_marks", "sidebar", "list_width", "palette"}
                 if "theme" in value or not layout & set(value):
                     theme = _text(value.get("theme"), "Theme", 10)
                     if theme not in {"light", "dark"}:
@@ -531,6 +535,10 @@ def create_app(data_dir: Path, token: str | None = None) -> Flask:
                     if value["sidebar"] not in SIDEBAR_MODES:
                         raise ValueError("Choose auto, collapsed or expanded for the side panel.")
                     values["sidebar"] = value["sidebar"]
+                if "palette" in value:
+                    if value["palette"] not in PALETTES:
+                        raise ValueError("Choose one of the color styles.")
+                    values["palette"] = value["palette"]
                 if "list_width" in value:
                     if not _list_width_ok(value["list_width"]):
                         raise ValueError("List width must be between 320 and 4000 pixels.")
@@ -543,6 +551,26 @@ def create_app(data_dir: Path, token: str | None = None) -> Flask:
                     except Exception:
                         app.logger.exception("Could not update the window theme")
             return jsonify(values)
+
+    @app.route("/api/auto-apply", methods=["GET", "PUT"])
+    def auto_apply_settings():
+        if request.method == "PUT":
+            rules = _object(body(), "Auto-apply settings")
+            if rules.get("mode") == "send" and auto_apply.read_rules(data_dir)["mode"] != "send":
+                pc_only("Turning on automatic sending")
+            with state.lock:
+                auto_apply.save_rules(data_dir, rules)
+        return jsonify(auto_apply.queue(data_dir))
+
+    @app.post("/api/auto-apply/preview")
+    def auto_apply_preview():
+        return jsonify(auto_apply.preview(data_dir, _object(body(), "Auto-apply settings")))
+
+    @app.post("/api/auto-apply/items/<int:identifier>")
+    def auto_apply_item(identifier):
+        status = _text(body().get("status"), "Status", 20)
+        with state.lock:
+            return jsonify(auto_apply.update_item(data_dir, identifier, status))
 
     @app.route("/api/adzuna-key", methods=["POST", "DELETE"])
     def adzuna_key():
@@ -661,7 +689,16 @@ def create_app(data_dir: Path, token: str | None = None) -> Flask:
             identifier = _job_id(value.get("job_id"))
             service.get_vacancy(data_dir, identifier)
         if action == "collect":
-            callback = lambda progress: service.collect(data_dir, progress=progress)
+            def callback(progress):
+                report = service.collect(data_dir, progress=progress)
+                try:
+                    report["auto_apply"] = auto_apply.run(data_dir, progress=progress, trigger="refresh")
+                except Exception as exc:  # Collection succeeded; auto-apply reports its own problem.
+                    app.logger.exception("Auto-apply after refresh failed")
+                    report["auto_apply"] = {"error": str(exc)}
+                return report
+        elif action == "auto-apply":
+            callback = lambda progress: auto_apply.run(data_dir, progress=progress, trigger="manual")
         elif action == "market-search":
             query = _text(value.get("query"), "Search", 120)
             market_country = _text(value.get("country", ""), "Country", 2)

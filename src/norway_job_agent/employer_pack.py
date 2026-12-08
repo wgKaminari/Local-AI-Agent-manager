@@ -1,4 +1,4 @@
-"""Built-in US employer boards, collected as one job site.
+"""Built-in employer boards (US and European), each pack collected as one job site.
 
 A few hundred company boards would pass the 250 configured sources and,
 saved in sources.json, would only reach new installs. Shipped as the "US
@@ -22,19 +22,28 @@ from pathlib import Path
 
 PACK_FILE = Path(__file__).parent / "data" / "us_employer_boards.json"
 STATE_KEY = "us_employers_read"
+# Job site id -> (pack file, state key, label used in progress and summaries).
+PACKS = {
+    "us_employers": (PACK_FILE, STATE_KEY, "US"),
+    "eu_employers": (Path(__file__).parent / "data" / "eu_employer_boards.json", "eu_employers_read", "European"),
+}
+# Workday refuses bursts of requests (HTTP 429). After a refusal the
+# remaining Workday boards wait this long instead of being asked again.
+WORKDAY_COOLDOWN_HOURS = 20
+WORKDAY_COOLDOWN_KEY = "workday_cooldown_until"
 REREAD_HOURS = 20
 WORKERS = 4
 WORKDAY_SEARCHES = 2
 WORKDAY_JOBS = 25
 
 
-@lru_cache(maxsize=1)
-def _pack() -> dict:
-    return json.loads(PACK_FILE.read_text(encoding="utf-8"))
+@lru_cache(maxsize=4)
+def _pack(path: Path = PACK_FILE) -> dict:
+    return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def boards() -> list[dict]:
-    return [dict(entry) for entry in _pack()["boards"]]
+def boards(pack: str = "us_employers") -> list[dict]:
+    return [dict(entry) for entry in _pack(PACKS[pack][0])["boards"]]
 
 
 def source_key(source: dict) -> str:
@@ -55,7 +64,7 @@ def configured_keys(sources: list[dict]) -> frozenset[str]:
 def _source(entry: dict, search: str | None = None) -> dict:
     from .countries import COUNTRIES
     # Every supported country: a US company's Berlin or Oslo office counts too.
-    source = {key: entry[key] for key in ("type", "board", "url", "name") if key in entry}
+    source = {key: entry[key] for key in ("type", "board", "url", "name", "region") if key in entry}
     source["countries"] = list(COUNTRIES)
     if entry["type"] == "workday":
         source.update(search_text=search or "", max_jobs=WORKDAY_JOBS)
@@ -71,7 +80,7 @@ def _read_at(value) -> datetime | None:
 
 
 def collect(run, tags: list[str], state: dict, *, keep, skip: frozenset[str] = frozenset(),
-            deadline: float, progress=None, now: datetime | None = None) -> None:
+            deadline: float, progress=None, now: datetime | None = None, pack: str = "us_employers") -> None:
     """Read the boards that are due into run; network only.
 
     keep(run, jobs, tags) stores accepted jobs on run. Never-read boards go
@@ -82,12 +91,18 @@ def collect(run, tags: list[str], state: dict, *, keep, skip: frozenset[str] = f
     from .countries import job_countries
 
     now = now or datetime.now(timezone.utc)
-    read = state.setdefault(STATE_KEY, {})
-    due, recent, configured = [], 0, 0
-    for entry in boards():
+    _, state_key, label = PACKS[pack]
+    read = state.setdefault(STATE_KEY if pack == "us_employers" else state_key, {})
+    cooling = _read_at(state.get(WORKDAY_COOLDOWN_KEY))
+    cooling = cooling is not None and cooling > now
+    due, recent, configured, paused = [], 0, 0, 0
+    for entry in boards() if pack == "us_employers" else boards(pack):
         key = source_key(entry)
         if key in skip:
             configured += 1
+            continue
+        if cooling and entry["type"] == "workday":
+            paused += 1
             continue
         last = _read_at(read.get(key))
         if last is not None and now - last < timedelta(hours=REREAD_HOURS):
@@ -99,10 +114,17 @@ def collect(run, tags: list[str], state: dict, *, keep, skip: frozenset[str] = f
     tasks = [(key, entry, _source(entry, search))
              for key, entry in due for search in (searches if entry["type"] == "workday" else [None])]
 
+    refused = {"workday": False}
+
     def fetch(task):
         if time.monotonic() > deadline:
             return task, None
-        return task, fetch_source(task[2])
+        if task[1]["type"] == "workday" and refused["workday"]:
+            return task, {"workday_skipped": True}
+        batch = fetch_source(task[2])
+        if task[1]["type"] == "workday" and batch["jobs"] is None and "rate limit" in str(batch["result"].get("error", "")):
+            refused["workday"] = True
+        return task, batch
 
     failed: set[str] = set()
     finished: set[str] = set()
@@ -112,9 +134,15 @@ def collect(run, tags: list[str], state: dict, *, keep, skip: frozenset[str] = f
             if batch is None:
                 run.has_more = True
                 continue
+            if batch.get("workday_skipped"):
+                paused += 1
+                continue
             result = batch["result"]
             if batch["jobs"] is None:
                 failed.add(key)
+                if entry["type"] == "workday" and "rate limit" in str(result.get("error", "")):
+                    paused += 1  # Reported once below, not as one failure per board.
+                    continue
                 run.errors.append(f"{entry['name']}: {result.get('error', 'not read')}")
                 continue
             postings += result.get("fetched", 0)
@@ -125,16 +153,21 @@ def collect(run, tags: list[str], state: dict, *, keep, skip: frozenset[str] = f
                 run.snapshots.append((batch["kind"], *batch["snapshot"]))
             finished.add(key)
             if progress is not None and done % 40 == 0:
-                progress(f"US tech employers: {done} of {len(tasks)} board reads, {len(run.jobs):,} vacancies…")
+                progress(f"{label} tech employers: {done} of {len(tasks)} board reads, {len(run.jobs):,} vacancies…")
     stamp = now.isoformat()
     for key in finished - failed:
         read[key] = stamp
         boards_read += 1
-    run.summary = (f"Read {boards_read} of {len(due) + recent + configured} US employer boards: "
+    if refused["workday"]:
+        state[WORKDAY_COOLDOWN_KEY] = (now + timedelta(hours=WORKDAY_COOLDOWN_HOURS)).isoformat()
+    run.summary = (f"Read {boards_read} of {len(due) + recent + configured} {label} employer boards: "
                    f"{postings:,} postings, {len(run.jobs):,} in your countries kept.")
     if recent:
         run.summary += f" {recent} boards were read in the last {REREAD_HOURS} hours and wait for a later refresh."
     if configured:
         run.summary += f" {configured} are already among your sources."
+    if paused:
+        run.summary += (f" Workday asked the app to slow down, so {paused} Workday "
+                        f"{'board waits' if paused == 1 else 'boards wait'} for a later refresh instead of being asked again.")
     if run.has_more:
         run.stopped = "Time budget reached; the next refresh continues with the remaining boards."

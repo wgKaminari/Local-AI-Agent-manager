@@ -1,0 +1,684 @@
+{
+ "checked_at": "2026-12-08",
+ "about": "Public company career boards of European tech employers, read as the 'European tech employers' job site. Each board was downloaded with the app's own collector on the date above; 'observed' counts are that day's postings by country (EU = Europe outside Norway and Germany), not recommendations. Boards in the US pack are not repeated here.",
+ "boards": [
+  {
+   "type": "lever",
+   "board": "agicap",
+   "name": "Agicap",
+   "observed": {
+    "jobs": 20,
+    "DE": 9,
+    "EU": 9,
+    "US": 1
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "alan",
+   "name": "Alan",
+   "observed": {
+    "jobs": 138,
+    "EU": 98
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "alephalpha",
+   "name": "Aleph Alpha",
+   "observed": {
+    "jobs": 7,
+    "DE": 7
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "algolia",
+   "name": "Algolia",
+   "observed": {
+    "jobs": 26,
+    "EU": 22,
+    "US": 3,
+    "DE": 1
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "apify",
+   "name": "Apify",
+   "observed": {
+    "jobs": 15,
+    "EU": 15
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "babbel",
+   "name": "Babbel",
+   "observed": {
+    "jobs": 8,
+    "DE": 6,
+    "US": 2
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "backmarket",
+   "name": "Back Market",
+   "observed": {
+    "jobs": 29,
+    "EU": 26
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "bitpanda",
+   "name": "Bitpanda",
+   "observed": {
+    "jobs": 25,
+    "EU": 24,
+    "DE": 5
+   }
+  },
+  {
+   "type": "lever",
+   "board": "blablacar",
+   "name": "BlaBlaCar",
+   "observed": {
+    "jobs": 7,
+    "UA": 1,
+    "EU": 5
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "celonis",
+   "name": "Celonis",
+   "observed": {
+    "jobs": 241,
+    "EU": 88,
+    "US": 64,
+    "DE": 58
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "cognite",
+   "name": "Cognite",
+   "observed": {
+    "jobs": 52,
+    "EU": 8,
+    "US": 12,
+    "NO": 10,
+    "DE": 2
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "commercetools",
+   "name": "commercetools",
+   "observed": {
+    "jobs": 22,
+    "US": 10,
+    "DE": 8,
+    "EU": 5
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "contentful",
+   "name": "Contentful",
+   "observed": {
+    "jobs": 48,
+    "US": 30,
+    "DE": 4,
+    "EU": 15
+   }
+  },
+  {
+   "type": "lever",
+   "board": "contentsquare",
+   "name": "Contentsquare",
+   "observed": {
+    "jobs": 25,
+    "EU": 11,
+    "US": 3
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "corti",
+   "name": "Corti",
+   "observed": {
+    "jobs": 7,
+    "EU": 7,
+    "US": 2
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "deepl",
+   "name": "DeepL",
+   "observed": {
+    "jobs": 8,
+    "EU": 5,
+    "DE": 2,
+    "US": 1
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "deliveroo",
+   "name": "Deliveroo",
+   "observed": {
+    "jobs": 190,
+    "EU": 159,
+    "DE": 1
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "deliveroo",
+   "name": "Deliveroo",
+   "observed": {
+    "jobs": 14,
+    "EU": 14
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "docplanner",
+   "name": "Docplanner",
+   "observed": {
+    "jobs": 34,
+    "EU": 32,
+    "DE": 2
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "doctolib",
+   "name": "Doctolib",
+   "observed": {
+    "jobs": 134,
+    "DE": 65,
+    "EU": 68
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "dust",
+   "name": "Dust",
+   "observed": {
+    "jobs": 33,
+    "EU": 26,
+    "US": 8
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "enpal",
+   "name": "Enpal",
+   "observed": {
+    "jobs": 192,
+    "DE": 152,
+    "EU": 23
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "faculty",
+   "name": "Faculty",
+   "observed": {
+    "jobs": 99,
+    "EU": 94
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "flix",
+   "name": "Flix",
+   "observed": {
+    "jobs": 172,
+    "EU": 62,
+    "DE": 67,
+    "US": 9,
+    "UA": 4
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "getyourguide",
+   "name": "GetYourGuide",
+   "observed": {
+    "jobs": 76,
+    "EU": 9,
+    "DE": 54,
+    "US": 2
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "gocardless",
+   "name": "GoCardless",
+   "observed": {
+    "jobs": 23,
+    "EU": 23
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "hellofresh",
+   "name": "HelloFresh",
+   "observed": {
+    "jobs": 351,
+    "DE": 85,
+    "US": 118,
+    "EU": 63
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "helsing",
+   "name": "Helsing",
+   "observed": {
+    "jobs": 174,
+    "DE": 129,
+    "EU": 57,
+    "US": 15
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "iceye",
+   "name": "ICEYE",
+   "observed": {
+    "jobs": 193,
+    "EU": 167,
+    "DE": 15,
+    "US": 1
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "improbable",
+   "name": "Improbable",
+   "observed": {
+    "jobs": 4,
+    "EU": 4
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "intercom",
+   "name": "Intercom",
+   "observed": {
+    "jobs": 130,
+    "US": 48,
+    "EU": 73,
+    "DE": 9
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "ledger",
+   "name": "Ledger",
+   "observed": {
+    "jobs": 18,
+    "EU": 18
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "legora",
+   "name": "Legora",
+   "observed": {
+    "jobs": 329,
+    "US": 149,
+    "EU": 136,
+    "DE": 12
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "lokalise",
+   "name": "Lokalise",
+   "observed": {
+    "jobs": 3,
+    "EU": 3
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "lovable",
+   "name": "Lovable",
+   "observed": {
+    "jobs": 76,
+    "EU": 62,
+    "US": 16
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "mirakl",
+   "name": "Mirakl",
+   "observed": {
+    "jobs": 23,
+    "EU": 21,
+    "US": 3,
+    "DE": 6
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "mollie",
+   "name": "Mollie",
+   "observed": {
+    "jobs": 45,
+    "EU": 44,
+    "DE": 1
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "monzo",
+   "name": "Monzo",
+   "observed": {
+    "jobs": 66,
+    "EU": 66
+   }
+  },
+  {
+   "type": "lever",
+   "board": "moonpay",
+   "name": "MoonPay",
+   "observed": {
+    "jobs": 21,
+    "EU": 5,
+    "US": 12
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "multiverse",
+   "name": "Multiverse",
+   "observed": {
+    "jobs": 17,
+    "EU": 17
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "n26",
+   "name": "N26",
+   "observed": {
+    "jobs": 28,
+    "EU": 13,
+    "DE": 22
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "n8n",
+   "name": "n8n",
+   "observed": {
+    "jobs": 83,
+    "DE": 50,
+    "EU": 57,
+    "NO": 31,
+    "UA": 2,
+    "US": 23
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "owkin",
+   "name": "Owkin",
+   "observed": {
+    "jobs": 6,
+    "EU": 5,
+    "DE": 3,
+    "US": 1
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "paddle",
+   "name": "Paddle",
+   "observed": {
+    "jobs": 12,
+    "EU": 10
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "parloa",
+   "name": "Parloa",
+   "observed": {
+    "jobs": 42,
+    "US": 14,
+    "DE": 25,
+    "EU": 5
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "photoroom",
+   "name": "Photoroom",
+   "observed": {
+    "jobs": 9,
+    "EU": 9,
+    "US": 1
+   }
+  },
+  {
+   "type": "lever",
+   "board": "pigment",
+   "name": "Pigment",
+   "observed": {
+    "jobs": 127,
+    "US": 34,
+    "EU": 75,
+    "DE": 8
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "pleo",
+   "name": "Pleo",
+   "observed": {
+    "jobs": 21,
+    "EU": 21,
+    "DE": 4
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "poolside",
+   "name": "Poolside",
+   "observed": {
+    "jobs": 4,
+    "EU": 4
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "qonto",
+   "name": "Qonto",
+   "observed": {
+    "jobs": 61,
+    "EU": 56,
+    "DE": 13
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "quantexa",
+   "name": "Quantexa",
+   "observed": {
+    "jobs": 58,
+    "EU": 35,
+    "DE": 3,
+    "US": 10
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "raisin",
+   "name": "Raisin",
+   "observed": {
+    "jobs": 32,
+    "DE": 24,
+    "US": 4,
+    "EU": 5
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "scandit",
+   "name": "Scandit",
+   "observed": {
+    "jobs": 8,
+    "EU": 8
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "solarisbank",
+   "name": "Solaris",
+   "observed": {
+    "jobs": 16,
+    "DE": 16
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "sorare",
+   "name": "Sorare",
+   "observed": {
+    "jobs": 2,
+    "EU": 2
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "sumup",
+   "name": "SumUp",
+   "observed": {
+    "jobs": 356,
+    "EU": 289,
+    "US": 8,
+    "DE": 43
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "supercell",
+   "name": "Supercell",
+   "observed": {
+    "jobs": 28,
+    "EU": 24,
+    "US": 1
+   }
+  },
+  {
+   "type": "lever",
+   "board": "swile",
+   "name": "Swile",
+   "observed": {
+    "jobs": 23,
+    "EU": 14
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "toogoodtogo",
+   "name": "Too Good To Go",
+   "observed": {
+    "jobs": 58,
+    "EU": 32,
+    "US": 12
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "traderepublicbank",
+   "name": "Trade Republic",
+   "observed": {
+    "jobs": 40,
+    "DE": 35,
+    "EU": 8
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "truecaller",
+   "name": "Truecaller",
+   "observed": {
+    "jobs": 34,
+    "EU": 17
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "truelayer",
+   "name": "TrueLayer",
+   "observed": {
+    "jobs": 5,
+    "EU": 5
+   }
+  },
+  {
+   "type": "ashby",
+   "board": "trustly",
+   "name": "Trustly",
+   "observed": {
+    "jobs": 47,
+    "EU": 18,
+    "US": 27
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "trustpilot",
+   "name": "Trustpilot",
+   "observed": {
+    "jobs": 46,
+    "US": 3,
+    "EU": 38,
+    "DE": 5
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "typeform",
+   "name": "Typeform",
+   "observed": {
+    "jobs": 6,
+    "DE": 3,
+    "EU": 4,
+    "US": 2
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "wallapop",
+   "name": "Wallapop",
+   "observed": {
+    "jobs": 5,
+    "EU": 5
+   }
+  },
+  {
+   "type": "greenhouse",
+   "board": "wolt",
+   "name": "Wolt",
+   "observed": {
+    "jobs": 201,
+    "EU": 146,
+    "DE": 30,
+    "NO": 3
+   }
+  }
+ ]
+}

@@ -37,7 +37,11 @@ from .profile import contains_phrase
 from .storage import canonical_url
 
 
-DEFAULT_QUERY = 'newer_than:90d {from:linkedin.com subject:"job alert" subject:"jobs for you" subject:vacancy subject:vacancies subject:stillingsvarsel}'
+# Job-alert senders and subjects in Norway, Germany, the rest of Europe and the USA.
+DEFAULT_QUERY = ('newer_than:90d {from:linkedin.com from:indeed.com from:stepstone.de from:glassdoor.com '
+                 'from:totaljobs.com from:welcometothejungle.com from:jobs.ch from:jobindex.dk from:jobicy.com '
+                 'from:finn.no subject:"job alert" subject:"jobs for you" subject:"new jobs" subject:vacancy '
+                 'subject:vacancies subject:stillingsvarsel subject:jobagent subject:"neue jobs"}')
 SCOPE = "https://www.googleapis.com/auth/gmail.readonly"
 AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
