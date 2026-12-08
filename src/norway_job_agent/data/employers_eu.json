@@ -1,0 +1,3007 @@
+[
+ {
+  "id": "eu-agicap",
+  "name": "Agicap",
+  "careers_url": "https://jobs.lever.co/agicap",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "lever",
+   "board": "agicap",
+   "name": "Agicap",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.lever.co/agicap",
+    "https://api.lever.co/v0/postings/agicap?mode=json"
+   ],
+   "detail": "Actual lever collector completed on 2026-12-08. Read 20 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 20,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 1,
+    "DE": 9,
+    "UA": 0,
+    "EU": 9
+   }
+  }
+ },
+ {
+  "id": "eu-alan",
+  "name": "Alan",
+  "careers_url": "https://jobs.ashbyhq.com/alan",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "alan",
+   "name": "Alan",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/alan",
+    "https://api.ashbyhq.com/posting-api/job-board/alan"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 138 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 138,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 98
+   }
+  }
+ },
+ {
+  "id": "eu-alephalpha",
+  "name": "Aleph Alpha",
+  "careers_url": "https://jobs.ashbyhq.com/alephalpha",
+  "countries": [
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "alephalpha",
+   "name": "Aleph Alpha",
+   "countries": [
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/alephalpha",
+    "https://api.ashbyhq.com/posting-api/job-board/alephalpha"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 7 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 7,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 7,
+    "UA": 0,
+    "EU": 0
+   }
+  }
+ },
+ {
+  "id": "eu-algolia",
+  "name": "Algolia",
+  "careers_url": "https://job-boards.greenhouse.io/algolia",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "algolia",
+   "name": "Algolia",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/algolia",
+    "https://boards-api.greenhouse.io/v1/boards/algolia/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 26 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 26,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 3,
+    "DE": 1,
+    "UA": 0,
+    "EU": 22
+   }
+  }
+ },
+ {
+  "id": "eu-apify",
+  "name": "Apify",
+  "careers_url": "https://jobs.ashbyhq.com/apify",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "apify",
+   "name": "Apify",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/apify",
+    "https://api.ashbyhq.com/posting-api/job-board/apify"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 15 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 15,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 15
+   }
+  }
+ },
+ {
+  "id": "eu-babbel",
+  "name": "Babbel",
+  "careers_url": "https://jobs.ashbyhq.com/babbel",
+  "countries": [
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "babbel",
+   "name": "Babbel",
+   "countries": [
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/babbel",
+    "https://api.ashbyhq.com/posting-api/job-board/babbel"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 8 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 8,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 2,
+    "DE": 6,
+    "UA": 0,
+    "EU": 0
+   }
+  }
+ },
+ {
+  "id": "eu-backmarket",
+  "name": "Back Market",
+  "careers_url": "https://jobs.ashbyhq.com/backmarket",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "backmarket",
+   "name": "Back Market",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/backmarket",
+    "https://api.ashbyhq.com/posting-api/job-board/backmarket"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 29 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 29,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 26
+   }
+  }
+ },
+ {
+  "id": "eu-bitpanda",
+  "name": "Bitpanda",
+  "careers_url": "https://job-boards.greenhouse.io/bitpanda",
+  "countries": [
+   "EU",
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "bitpanda",
+   "name": "Bitpanda",
+   "countries": [
+    "EU",
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/bitpanda",
+    "https://boards-api.greenhouse.io/v1/boards/bitpanda/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 25 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 25,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 5,
+    "UA": 0,
+    "EU": 24
+   }
+  }
+ },
+ {
+  "id": "eu-blablacar",
+  "name": "BlaBlaCar",
+  "careers_url": "https://jobs.lever.co/blablacar",
+  "countries": [
+   "EU",
+   "UA"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "lever",
+   "board": "blablacar",
+   "name": "BlaBlaCar",
+   "countries": [
+    "EU",
+    "UA"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.lever.co/blablacar",
+    "https://api.lever.co/v0/postings/blablacar?mode=json"
+   ],
+   "detail": "Actual lever collector completed on 2026-12-08. Read 7 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 7,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 1,
+    "EU": 5
+   }
+  }
+ },
+ {
+  "id": "ats-celonis",
+  "name": "Celonis",
+  "careers_url": "https://job-boards.greenhouse.io/celonis",
+  "countries": [
+   "US",
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "celonis",
+   "name": "Celonis",
+   "countries": [
+    "US",
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/celonis",
+    "https://boards-api.greenhouse.io/v1/boards/celonis/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse application collector completed on 2026-10-09. Read 227 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 227,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 51,
+    "DE": 46,
+    "UA": 0
+   },
+   "role_examples_observed": [
+    {
+     "title": "Analytics Engineer — Data Analytics & Transformation (DAT)",
+     "location": "Bangalore, India",
+     "source_url": "https://job-boards.greenhouse.io/celonis/jobs/7986348003?gh_jid=7986348003"
+    },
+    {
+     "title": "Associate (AI) Solution Consultant",
+     "location": "Bangalore, India",
+     "source_url": "https://job-boards.greenhouse.io/celonis/jobs/7784391003?gh_jid=7784391003"
+    },
+    {
+     "title": "Associate (AI) Solution Consultant (Benelux) - Orbit Program",
+     "location": "Madrid, Spain",
+     "source_url": "https://job-boards.greenhouse.io/celonis/jobs/7885977003?gh_jid=7885977003"
+    }
+   ]
+  }
+ },
+ {
+  "id": "cognite",
+  "name": "Cognite",
+  "careers_url": "https://job-boards.greenhouse.io/cognite",
+  "countries": [
+   "NO",
+   "US",
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "source": {
+   "type": "greenhouse",
+   "board": "cognite",
+   "name": "Cognite",
+   "countries": [
+    "NO",
+    "US",
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/cognite",
+    "https://boards-api.greenhouse.io/v1/boards/cognite/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse application collector completed on 2026-10-09. Read 52 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 52,
+   "country_matches_observed": {
+    "NO": 10,
+    "US": 9,
+    "DE": 2,
+    "UA": 0
+   },
+   "role_examples_observed": [
+    {
+     "title": "Academy Engineer - (Data Scientist- Training)",
+     "location": "India (Bengaluru)",
+     "source_url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4969944101"
+    },
+    {
+     "title": "Data Engineer",
+     "location": "India (Bengaluru)",
+     "source_url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4941489101"
+    },
+    {
+     "title": "Data Engineer II",
+     "location": "Norway (Oslo)",
+     "source_url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4986981101"
+    }
+   ]
+  },
+  "access_mode": "automatic"
+ },
+ {
+  "id": "ats-commercetools",
+  "name": "commercetools",
+  "careers_url": "https://job-boards.greenhouse.io/commercetools",
+  "countries": [
+   "US",
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "commercetools",
+   "name": "commercetools",
+   "countries": [
+    "US",
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/commercetools",
+    "https://boards-api.greenhouse.io/v1/boards/commercetools/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse application collector completed on 2026-10-09. Read 31 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 31,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 10,
+    "DE": 12,
+    "UA": 0
+   }
+  }
+ },
+ {
+  "id": "ats-contentful",
+  "name": "Contentful",
+  "careers_url": "https://job-boards.greenhouse.io/contentful",
+  "countries": [
+   "US",
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "contentful",
+   "name": "Contentful",
+   "countries": [
+    "US",
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/contentful",
+    "https://boards-api.greenhouse.io/v1/boards/contentful/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse application collector completed on 2026-10-09. Read 19 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 19,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 6,
+    "DE": 1,
+    "UA": 0
+   }
+  }
+ },
+ {
+  "id": "eu-contentsquare",
+  "name": "Contentsquare",
+  "careers_url": "https://jobs.lever.co/contentsquare",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "lever",
+   "board": "contentsquare",
+   "name": "Contentsquare",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.lever.co/contentsquare",
+    "https://api.lever.co/v0/postings/contentsquare?mode=json"
+   ],
+   "detail": "Actual lever collector completed on 2026-12-08. Read 25 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 25,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 3,
+    "DE": 0,
+    "UA": 0,
+    "EU": 11
+   }
+  }
+ },
+ {
+  "id": "eu-corti",
+  "name": "Corti",
+  "careers_url": "https://jobs.ashbyhq.com/corti",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "corti",
+   "name": "Corti",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/corti",
+    "https://api.ashbyhq.com/posting-api/job-board/corti"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 7 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 7,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 2,
+    "DE": 0,
+    "UA": 0,
+    "EU": 7
+   }
+  }
+ },
+ {
+  "id": "eu-deepl",
+  "name": "DeepL",
+  "careers_url": "https://jobs.ashbyhq.com/deepl",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "deepl",
+   "name": "DeepL",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/deepl",
+    "https://api.ashbyhq.com/posting-api/job-board/deepl"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 8 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 8,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 1,
+    "DE": 2,
+    "UA": 0,
+    "EU": 5
+   }
+  }
+ },
+ {
+  "id": "eu-deliveroo",
+  "name": "Deliveroo",
+  "careers_url": "https://job-boards.greenhouse.io/deliveroo",
+  "countries": [
+   "EU",
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "deliveroo",
+   "name": "Deliveroo",
+   "countries": [
+    "EU",
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/deliveroo",
+    "https://boards-api.greenhouse.io/v1/boards/deliveroo/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 190 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 190,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 1,
+    "UA": 0,
+    "EU": 159
+   }
+  }
+ },
+ {
+  "id": "eu-docplanner",
+  "name": "Docplanner",
+  "careers_url": "https://jobs.ashbyhq.com/docplanner",
+  "countries": [
+   "EU",
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "docplanner",
+   "name": "Docplanner",
+   "countries": [
+    "EU",
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/docplanner",
+    "https://api.ashbyhq.com/posting-api/job-board/docplanner"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 34 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 34,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 2,
+    "UA": 0,
+    "EU": 32
+   }
+  }
+ },
+ {
+  "id": "eu-doctolib",
+  "name": "Doctolib",
+  "careers_url": "https://jobs.ashbyhq.com/doctolib",
+  "countries": [
+   "EU",
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "doctolib",
+   "name": "Doctolib",
+   "countries": [
+    "EU",
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/doctolib",
+    "https://api.ashbyhq.com/posting-api/job-board/doctolib"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 134 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 134,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 65,
+    "UA": 0,
+    "EU": 68
+   }
+  }
+ },
+ {
+  "id": "eu-dust",
+  "name": "Dust",
+  "careers_url": "https://jobs.ashbyhq.com/dust",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "dust",
+   "name": "Dust",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/dust",
+    "https://api.ashbyhq.com/posting-api/job-board/dust"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 33 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 33,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 8,
+    "DE": 0,
+    "UA": 0,
+    "EU": 26
+   }
+  }
+ },
+ {
+  "id": "ats-enpal",
+  "name": "Enpal",
+  "careers_url": "https://jobs.ashbyhq.com/enpal",
+  "countries": [
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "energy",
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "enpal",
+   "name": "Enpal",
+   "countries": [
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/enpal",
+    "https://api.ashbyhq.com/posting-api/job-board/enpal"
+   ],
+   "detail": "Actual ashby application collector completed on 2026-10-09. Read 148 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 148,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 108,
+    "UA": 0
+   }
+  }
+ },
+ {
+  "id": "eu-faculty",
+  "name": "Faculty",
+  "careers_url": "https://jobs.ashbyhq.com/faculty",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "faculty",
+   "name": "Faculty",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/faculty",
+    "https://api.ashbyhq.com/posting-api/job-board/faculty"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 99 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 99,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 94
+   }
+  }
+ },
+ {
+  "id": "eu-flix",
+  "name": "Flix",
+  "careers_url": "https://job-boards.greenhouse.io/flix",
+  "countries": [
+   "EU",
+   "DE",
+   "US",
+   "UA"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "flix",
+   "name": "Flix",
+   "countries": [
+    "EU",
+    "DE",
+    "US",
+    "UA"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/flix",
+    "https://boards-api.greenhouse.io/v1/boards/flix/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 172 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 172,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 9,
+    "DE": 67,
+    "UA": 4,
+    "EU": 62
+   }
+  }
+ },
+ {
+  "id": "eu-gocardless",
+  "name": "GoCardless",
+  "careers_url": "https://job-boards.greenhouse.io/gocardless",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "gocardless",
+   "name": "GoCardless",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/gocardless",
+    "https://boards-api.greenhouse.io/v1/boards/gocardless/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 23 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 23,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 23
+   }
+  }
+ },
+ {
+  "id": "eu-hellofresh",
+  "name": "HelloFresh",
+  "careers_url": "https://job-boards.greenhouse.io/hellofresh",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "hellofresh",
+   "name": "HelloFresh",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/hellofresh",
+    "https://boards-api.greenhouse.io/v1/boards/hellofresh/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 351 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 351,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 118,
+    "DE": 85,
+    "UA": 0,
+    "EU": 63
+   }
+  }
+ },
+ {
+  "id": "eu-helsing",
+  "name": "Helsing",
+  "careers_url": "https://job-boards.greenhouse.io/helsing",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "helsing",
+   "name": "Helsing",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/helsing",
+    "https://boards-api.greenhouse.io/v1/boards/helsing/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 174 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 174,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 15,
+    "DE": 129,
+    "UA": 0,
+    "EU": 57
+   }
+  }
+ },
+ {
+  "id": "eu-iceye",
+  "name": "ICEYE",
+  "careers_url": "https://jobs.ashbyhq.com/iceye",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "iceye",
+   "name": "ICEYE",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/iceye",
+    "https://api.ashbyhq.com/posting-api/job-board/iceye"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 193 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 193,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 1,
+    "DE": 15,
+    "UA": 0,
+    "EU": 167
+   }
+  }
+ },
+ {
+  "id": "eu-improbable",
+  "name": "Improbable",
+  "careers_url": "https://jobs.ashbyhq.com/improbable",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "improbable",
+   "name": "Improbable",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/improbable",
+    "https://api.ashbyhq.com/posting-api/job-board/improbable"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 4 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 4,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 4
+   }
+  }
+ },
+ {
+  "id": "eu-intercom",
+  "name": "Intercom",
+  "careers_url": "https://job-boards.greenhouse.io/intercom",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "intercom",
+   "name": "Intercom",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/intercom",
+    "https://boards-api.greenhouse.io/v1/boards/intercom/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 130 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 130,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 48,
+    "DE": 9,
+    "UA": 0,
+    "EU": 73
+   }
+  }
+ },
+ {
+  "id": "eu-ledger",
+  "name": "Ledger",
+  "careers_url": "https://jobs.ashbyhq.com/ledger",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "ledger",
+   "name": "Ledger",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/ledger",
+    "https://api.ashbyhq.com/posting-api/job-board/ledger"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 18 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 18,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 18
+   }
+  }
+ },
+ {
+  "id": "eu-legora",
+  "name": "Legora",
+  "careers_url": "https://jobs.ashbyhq.com/legora",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "legora",
+   "name": "Legora",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/legora",
+    "https://api.ashbyhq.com/posting-api/job-board/legora"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 329 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 329,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 149,
+    "DE": 12,
+    "UA": 0,
+    "EU": 136
+   }
+  }
+ },
+ {
+  "id": "eu-lokalise",
+  "name": "Lokalise",
+  "careers_url": "https://job-boards.greenhouse.io/lokalise",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "lokalise",
+   "name": "Lokalise",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/lokalise",
+    "https://boards-api.greenhouse.io/v1/boards/lokalise/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 3 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 3,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 3
+   }
+  }
+ },
+ {
+  "id": "eu-lovable",
+  "name": "Lovable",
+  "careers_url": "https://jobs.ashbyhq.com/lovable",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "lovable",
+   "name": "Lovable",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/lovable",
+    "https://api.ashbyhq.com/posting-api/job-board/lovable"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 76 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 76,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 16,
+    "DE": 0,
+    "UA": 0,
+    "EU": 62
+   }
+  }
+ },
+ {
+  "id": "eu-mirakl",
+  "name": "Mirakl",
+  "careers_url": "https://job-boards.greenhouse.io/mirakl",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "mirakl",
+   "name": "Mirakl",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/mirakl",
+    "https://boards-api.greenhouse.io/v1/boards/mirakl/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 23 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 23,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 3,
+    "DE": 6,
+    "UA": 0,
+    "EU": 21
+   }
+  }
+ },
+ {
+  "id": "eu-mollie",
+  "name": "Mollie",
+  "careers_url": "https://jobs.ashbyhq.com/mollie",
+  "countries": [
+   "EU",
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "mollie",
+   "name": "Mollie",
+   "countries": [
+    "EU",
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/mollie",
+    "https://api.ashbyhq.com/posting-api/job-board/mollie"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 45 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 45,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 1,
+    "UA": 0,
+    "EU": 44
+   }
+  }
+ },
+ {
+  "id": "eu-monzo",
+  "name": "Monzo",
+  "careers_url": "https://job-boards.greenhouse.io/monzo",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "monzo",
+   "name": "Monzo",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/monzo",
+    "https://boards-api.greenhouse.io/v1/boards/monzo/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 66 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 66,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 66
+   }
+  }
+ },
+ {
+  "id": "eu-moonpay",
+  "name": "MoonPay",
+  "careers_url": "https://jobs.lever.co/moonpay",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "lever",
+   "board": "moonpay",
+   "name": "MoonPay",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.lever.co/moonpay",
+    "https://api.lever.co/v0/postings/moonpay?mode=json"
+   ],
+   "detail": "Actual lever collector completed on 2026-12-08. Read 21 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 21,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 12,
+    "DE": 0,
+    "UA": 0,
+    "EU": 5
+   }
+  }
+ },
+ {
+  "id": "eu-multiverse",
+  "name": "Multiverse",
+  "careers_url": "https://jobs.ashbyhq.com/multiverse",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "multiverse",
+   "name": "Multiverse",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/multiverse",
+    "https://api.ashbyhq.com/posting-api/job-board/multiverse"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 17 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 17,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 17
+   }
+  }
+ },
+ {
+  "id": "ats-n26",
+  "name": "N26",
+  "careers_url": "https://job-boards.greenhouse.io/n26",
+  "countries": [
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "financial services"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "n26",
+   "name": "N26",
+   "countries": [
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/n26",
+    "https://boards-api.greenhouse.io/v1/boards/n26/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse application collector completed on 2026-10-09. Read 42 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 42,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 28,
+    "UA": 0
+   },
+   "role_examples_observed": [
+    {
+     "title": "Data Scientist",
+     "location": "Barcelona; Barcelona, Barcelona, Spain",
+     "source_url": "https://n26.com/en-eu/careers/positions/8261383?gh_jid=8261383"
+    },
+    {
+     "title": "Data Scientist",
+     "location": "Berlin; Barcelona, Barcelona, Spain",
+     "source_url": "https://n26.com/en-eu/careers/positions/8260904?gh_jid=8260904"
+    }
+   ]
+  }
+ },
+ {
+  "id": "eu-n8n",
+  "name": "n8n",
+  "careers_url": "https://jobs.ashbyhq.com/n8n",
+  "countries": [
+   "EU",
+   "NO",
+   "DE",
+   "US",
+   "UA"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "n8n",
+   "name": "n8n",
+   "countries": [
+    "EU",
+    "NO",
+    "DE",
+    "US",
+    "UA"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/n8n",
+    "https://api.ashbyhq.com/posting-api/job-board/n8n"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 83 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 83,
+   "country_matches_observed": {
+    "NO": 31,
+    "US": 23,
+    "DE": 50,
+    "UA": 2,
+    "EU": 57
+   }
+  }
+ },
+ {
+  "id": "ats-owkin",
+  "name": "Owkin",
+  "careers_url": "https://jobs.ashbyhq.com/owkin",
+  "countries": [
+   "US",
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "healthcare",
+   "artificial intelligence"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "owkin",
+   "name": "Owkin",
+   "countries": [
+    "US",
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/owkin",
+    "https://api.ashbyhq.com/posting-api/job-board/owkin"
+   ],
+   "detail": "Actual ashby application collector completed on 2026-10-09. Read 5 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 5,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 1,
+    "DE": 3,
+    "UA": 0
+   }
+  }
+ },
+ {
+  "id": "eu-paddle",
+  "name": "Paddle",
+  "careers_url": "https://jobs.ashbyhq.com/paddle",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "paddle",
+   "name": "Paddle",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/paddle",
+    "https://api.ashbyhq.com/posting-api/job-board/paddle"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 12 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 12,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 10
+   }
+  }
+ },
+ {
+  "id": "eu-parloa",
+  "name": "Parloa",
+  "careers_url": "https://jobs.ashbyhq.com/parloa",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "parloa",
+   "name": "Parloa",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/parloa",
+    "https://api.ashbyhq.com/posting-api/job-board/parloa"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 42 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 42,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 14,
+    "DE": 25,
+    "UA": 0,
+    "EU": 5
+   }
+  }
+ },
+ {
+  "id": "eu-photoroom",
+  "name": "Photoroom",
+  "careers_url": "https://jobs.ashbyhq.com/photoroom",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "photoroom",
+   "name": "Photoroom",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/photoroom",
+    "https://api.ashbyhq.com/posting-api/job-board/photoroom"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 9 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 9,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 1,
+    "DE": 0,
+    "UA": 0,
+    "EU": 9
+   }
+  }
+ },
+ {
+  "id": "eu-pigment",
+  "name": "Pigment",
+  "careers_url": "https://jobs.lever.co/pigment",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "lever",
+   "board": "pigment",
+   "name": "Pigment",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.lever.co/pigment",
+    "https://api.lever.co/v0/postings/pigment?mode=json"
+   ],
+   "detail": "Actual lever collector completed on 2026-12-08. Read 127 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 127,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 34,
+    "DE": 8,
+    "UA": 0,
+    "EU": 75
+   }
+  }
+ },
+ {
+  "id": "eu-pleo",
+  "name": "Pleo",
+  "careers_url": "https://jobs.ashbyhq.com/pleo",
+  "countries": [
+   "EU",
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "pleo",
+   "name": "Pleo",
+   "countries": [
+    "EU",
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/pleo",
+    "https://api.ashbyhq.com/posting-api/job-board/pleo"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 21 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 21,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 4,
+    "UA": 0,
+    "EU": 21
+   }
+  }
+ },
+ {
+  "id": "eu-poolside",
+  "name": "Poolside",
+  "careers_url": "https://jobs.ashbyhq.com/poolside",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "poolside",
+   "name": "Poolside",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/poolside",
+    "https://api.ashbyhq.com/posting-api/job-board/poolside"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 4 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 4,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 4
+   }
+  }
+ },
+ {
+  "id": "eu-qonto",
+  "name": "Qonto",
+  "careers_url": "https://jobs.ashbyhq.com/qonto",
+  "countries": [
+   "EU",
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "qonto",
+   "name": "Qonto",
+   "countries": [
+    "EU",
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/qonto",
+    "https://api.ashbyhq.com/posting-api/job-board/qonto"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 61 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 61,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 13,
+    "UA": 0,
+    "EU": 56
+   }
+  }
+ },
+ {
+  "id": "eu-quantexa",
+  "name": "Quantexa",
+  "careers_url": "https://jobs.ashbyhq.com/quantexa",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "quantexa",
+   "name": "Quantexa",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/quantexa",
+    "https://api.ashbyhq.com/posting-api/job-board/quantexa"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 58 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 58,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 10,
+    "DE": 3,
+    "UA": 0,
+    "EU": 35
+   }
+  }
+ },
+ {
+  "id": "ats-raisin",
+  "name": "Raisin",
+  "careers_url": "https://job-boards.greenhouse.io/raisin",
+  "countries": [
+   "US",
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "raisin",
+   "name": "Raisin",
+   "countries": [
+    "US",
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/raisin",
+    "https://boards-api.greenhouse.io/v1/boards/raisin/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse application collector completed on 2026-10-09. Read 41 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 41,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 3,
+    "DE": 34,
+    "UA": 0
+   }
+  }
+ },
+ {
+  "id": "eu-scandit",
+  "name": "Scandit",
+  "careers_url": "https://job-boards.greenhouse.io/scandit",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "scandit",
+   "name": "Scandit",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/scandit",
+    "https://boards-api.greenhouse.io/v1/boards/scandit/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 8 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 8,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 8
+   }
+  }
+ },
+ {
+  "id": "eu-solarisbank",
+  "name": "Solaris",
+  "careers_url": "https://job-boards.greenhouse.io/solarisbank",
+  "countries": [
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "solarisbank",
+   "name": "Solaris",
+   "countries": [
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/solarisbank",
+    "https://boards-api.greenhouse.io/v1/boards/solarisbank/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 16 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 16,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 16,
+    "UA": 0,
+    "EU": 0
+   }
+  }
+ },
+ {
+  "id": "eu-sorare",
+  "name": "Sorare",
+  "careers_url": "https://jobs.ashbyhq.com/sorare",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "sorare",
+   "name": "Sorare",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/sorare",
+    "https://api.ashbyhq.com/posting-api/job-board/sorare"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 2 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 2,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 2
+   }
+  }
+ },
+ {
+  "id": "eu-sumup",
+  "name": "SumUp",
+  "careers_url": "https://job-boards.greenhouse.io/sumup",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "sumup",
+   "name": "SumUp",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/sumup",
+    "https://boards-api.greenhouse.io/v1/boards/sumup/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 356 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 356,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 8,
+    "DE": 43,
+    "UA": 0,
+    "EU": 289
+   }
+  }
+ },
+ {
+  "id": "eu-supercell",
+  "name": "Supercell",
+  "careers_url": "https://jobs.ashbyhq.com/supercell",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "supercell",
+   "name": "Supercell",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/supercell",
+    "https://api.ashbyhq.com/posting-api/job-board/supercell"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 28 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 28,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 1,
+    "DE": 0,
+    "UA": 0,
+    "EU": 24
+   }
+  }
+ },
+ {
+  "id": "eu-swile",
+  "name": "Swile",
+  "careers_url": "https://jobs.lever.co/swile",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "lever",
+   "board": "swile",
+   "name": "Swile",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.lever.co/swile",
+    "https://api.lever.co/v0/postings/swile?mode=json"
+   ],
+   "detail": "Actual lever collector completed on 2026-12-08. Read 23 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 23,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 14
+   }
+  }
+ },
+ {
+  "id": "eu-toogoodtogo",
+  "name": "Too Good To Go",
+  "careers_url": "https://jobs.ashbyhq.com/toogoodtogo",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "toogoodtogo",
+   "name": "Too Good To Go",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/toogoodtogo",
+    "https://api.ashbyhq.com/posting-api/job-board/toogoodtogo"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 58 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 58,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 12,
+    "DE": 0,
+    "UA": 0,
+    "EU": 32
+   }
+  }
+ },
+ {
+  "id": "eu-traderepublicbank",
+  "name": "Trade Republic",
+  "careers_url": "https://job-boards.greenhouse.io/traderepublicbank",
+  "countries": [
+   "EU",
+   "DE"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "traderepublicbank",
+   "name": "Trade Republic",
+   "countries": [
+    "EU",
+    "DE"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/traderepublicbank",
+    "https://boards-api.greenhouse.io/v1/boards/traderepublicbank/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 40 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 40,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 35,
+    "UA": 0,
+    "EU": 8
+   }
+  }
+ },
+ {
+  "id": "eu-truecaller",
+  "name": "Truecaller",
+  "careers_url": "https://job-boards.greenhouse.io/truecaller",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "truecaller",
+   "name": "Truecaller",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/truecaller",
+    "https://boards-api.greenhouse.io/v1/boards/truecaller/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 34 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 34,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 17
+   }
+  }
+ },
+ {
+  "id": "eu-truelayer",
+  "name": "TrueLayer",
+  "careers_url": "https://jobs.ashbyhq.com/truelayer",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "truelayer",
+   "name": "TrueLayer",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/truelayer",
+    "https://api.ashbyhq.com/posting-api/job-board/truelayer"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 5 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 5,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 5
+   }
+  }
+ },
+ {
+  "id": "eu-trustly",
+  "name": "Trustly",
+  "careers_url": "https://jobs.ashbyhq.com/trustly",
+  "countries": [
+   "EU",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "ashby",
+   "board": "trustly",
+   "name": "Trustly",
+   "countries": [
+    "EU",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://jobs.ashbyhq.com/trustly",
+    "https://api.ashbyhq.com/posting-api/job-board/trustly"
+   ],
+   "detail": "Actual ashby collector completed on 2026-12-08. Read 47 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 47,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 27,
+    "DE": 0,
+    "UA": 0,
+    "EU": 18
+   }
+  }
+ },
+ {
+  "id": "eu-trustpilot",
+  "name": "Trustpilot",
+  "careers_url": "https://job-boards.greenhouse.io/trustpilot",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "trustpilot",
+   "name": "Trustpilot",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/trustpilot",
+    "https://boards-api.greenhouse.io/v1/boards/trustpilot/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 46 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 46,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 3,
+    "DE": 5,
+    "UA": 0,
+    "EU": 38
+   }
+  }
+ },
+ {
+  "id": "eu-typeform",
+  "name": "Typeform",
+  "careers_url": "https://job-boards.greenhouse.io/typeform",
+  "countries": [
+   "EU",
+   "DE",
+   "US"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "typeform",
+   "name": "Typeform",
+   "countries": [
+    "EU",
+    "DE",
+    "US"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/typeform",
+    "https://boards-api.greenhouse.io/v1/boards/typeform/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 6 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 6,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 2,
+    "DE": 3,
+    "UA": 0,
+    "EU": 4
+   }
+  }
+ },
+ {
+  "id": "eu-wallapop",
+  "name": "Wallapop",
+  "careers_url": "https://job-boards.greenhouse.io/wallapop",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "wallapop",
+   "name": "Wallapop",
+   "countries": [
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed of a European tech company. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/wallapop",
+    "https://boards-api.greenhouse.io/v1/boards/wallapop/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse collector completed on 2026-12-08. Read 5 public postings; country counts use structured addresses and location hints. Counts are observations, not recommendations or eligibility checks. No applications sent.",
+   "jobs_observed": 5,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 0,
+    "DE": 0,
+    "UA": 0,
+    "EU": 5
+   }
+  }
+ },
+ {
+  "id": "ats-wolt",
+  "name": "Wolt",
+  "careers_url": "https://job-boards.greenhouse.io/wolt",
+  "countries": [
+   "NO",
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "technology",
+   "logistics"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "wolt",
+   "name": "Wolt",
+   "countries": [
+    "NO",
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08 from observed European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/wolt",
+    "https://boards-api.greenhouse.io/v1/boards/wolt/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse application collector completed on 2026-10-09. Read 221 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 221,
+   "country_matches_observed": {
+    "NO": 3,
+    "US": 0,
+    "DE": 34,
+    "UA": 0
+   }
+  }
+ },
+ {
+  "id": "ats-getyourguide",
+  "name": "GetYourGuide",
+  "careers_url": "https://job-boards.greenhouse.io/getyourguide",
+  "countries": [
+   "US",
+   "DE",
+   "EU"
+  ],
+  "sectors": [
+   "travel and technology"
+  ],
+  "access_mode": "automatic",
+  "source": {
+   "type": "greenhouse",
+   "board": "getyourguide",
+   "name": "GetYourGuide",
+   "countries": [
+    "US",
+    "DE",
+    "EU"
+   ]
+  },
+  "note": "Verified public employer feed. Collection reads roles across experience levels; the recommendation profile determines suitability. Country scope is based on observed locations; remote work, language, authorization and degree requirements must be reviewed per vacancy. Europe added on 2026-12-08: the employer's public board lists European postings.",
+  "checked_at": "2026-10-09",
+  "verification": {
+   "status": "collector_checked",
+   "evidence_urls": [
+    "https://job-boards.greenhouse.io/getyourguide",
+    "https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true"
+   ],
+   "detail": "Actual greenhouse application collector completed on 2026-10-09. Read 63 public postings; country counts use structured addresses and location hints. Full public feed, not a role-specific search. Counts are observations, not candidate recommendations or eligibility checks. Generic remote locations are not assigned to a country. No applications sent.",
+   "jobs_observed": 63,
+   "country_matches_observed": {
+    "NO": 0,
+    "US": 2,
+    "DE": 47,
+    "UA": 0
+   }
+  }
+ },
+ {
+  "id": "eu-booking",
+  "name": "Booking.com",
+  "careers_url": "https://careers.booking.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "travel technology"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://careers.booking.com/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-delivery-hero",
+  "name": "Delivery Hero",
+  "careers_url": "https://careers.deliveryhero.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "delivery platform"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://careers.deliveryhero.com/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-asml",
+  "name": "ASML",
+  "careers_url": "https://www.asml.com/en/careers",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "semiconductors"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.asml.com/en/careers"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-nokia",
+  "name": "Nokia",
+  "careers_url": "https://www.nokia.com/about-us/careers/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "telecommunications"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.nokia.com/about-us/careers/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-klarna",
+  "name": "Klarna",
+  "careers_url": "https://www.klarna.com/careers/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "fintech"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.klarna.com/careers/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-king",
+  "name": "King",
+  "careers_url": "https://careers.king.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "games"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://careers.king.com/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-arm",
+  "name": "Arm",
+  "careers_url": "https://careers.arm.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "semiconductors"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://careers.arm.com/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-wise",
+  "name": "Wise",
+  "careers_url": "https://wise.jobs/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "fintech"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://wise.jobs/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-bolt",
+  "name": "Bolt",
+  "careers_url": "https://bolt.eu/en/careers/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "mobility"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://bolt.eu/en/careers/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-philips",
+  "name": "Philips",
+  "careers_url": "https://careers.philips.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "health technology"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://careers.philips.com/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-ing",
+  "name": "ING",
+  "careers_url": "https://www.ing.jobs/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "banking"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.ing.jobs/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-vinted",
+  "name": "Vinted",
+  "careers_url": "https://careers.vinted.com/",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "e-commerce"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://careers.vinted.com/"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-nord-security",
+  "name": "Nord Security",
+  "careers_url": "https://nordsecurity.com/careers",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "cybersecurity"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://nordsecurity.com/careers"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ },
+ {
+  "id": "eu-uipath",
+  "name": "UiPath",
+  "careers_url": "https://www.uipath.com/company/careers",
+  "countries": [
+   "EU"
+  ],
+  "sectors": [
+   "automation software"
+  ],
+  "access_mode": "manual",
+  "source": null,
+  "note": "Official employer career portal for European discovery. Select the country on the portal and inspect each vacancy. Open the career page or import a vacancy/job-alert email; no automatic connector is enabled for this entry.",
+  "checked_at": "2026-12-08",
+  "verification": {
+   "status": "official_page_reviewed",
+   "evidence_urls": [
+    "https://www.uipath.com/company/careers"
+   ],
+   "detail": "Official career page responded on 2026-12-08 and was reviewed for source identity. Automatic collection is not configured."
+  }
+ }
+]

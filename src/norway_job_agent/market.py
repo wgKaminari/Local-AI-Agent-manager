@@ -40,7 +40,7 @@ _STOPWORDS = frozenset({
     "and", "or", "the", "of", "in", "for", "with", "a", "an", "to", "at", "on", "og", "i", "und", "der",
     "die", "das", "für", "mit", "m", "w", "d", "f", "x", "div", "all", "genders", "senior", "junior", "lead",
 })
-REMOTE = ("NO", "US", "DE", "UA")
+REMOTE = ("NO", "US", "DE", "UA", "EU")
 # Title words that say little about a role on their own. For a multi-word
 # search, a title needs one of the more specific words ("DevOps" in "Linux
 # DevOps") before an advert without text counts as a candidate.
@@ -74,8 +74,14 @@ class Provider:
 PROVIDERS: dict[str, Provider] = {
     "arbeitsagentur": Provider("Bundesagentur für Arbeit", ("DE",), "https://www.arbeitsagentur.de/jobsuche/",
                                max_queries=16, note="Germany's federal job agency: most German vacancies, official free API."),
-    "arbeitnow": Provider("Arbeitnow", ("DE",), "https://www.arbeitnow.com/", per_query=False,
-                          note="German tech and English-speaking jobs; free public API."),
+    "arbeitnow": Provider("Arbeitnow", ("DE", "EU"), "https://www.arbeitnow.com/", per_query=False,
+                          note="German and European tech and English-speaking jobs; free public API."),
+    "jobicy": Provider("Jobicy", ("EU", "US", "NO", "DE"), "https://jobicy.com/", per_query=False,
+                       note="Remote jobs for Europe and the USA, by region; free public API. Jobs link to Jobicy."),
+    "eu_employers": Provider("European tech employers", ("EU", "NO", "DE"),
+                             "https://github.com/wgKaminari/Local-AI-Agent-manager/blob/main/docs/market-search.md#european-tech-employers",
+                             per_query=False, note="Verified career boards of European tech companies (Greenhouse, Lever, "
+                                                   "Ashby), each read at most once a day."),
     "djinni": Provider("Djinni", ("UA",), "https://djinni.co/jobs/", note="Ukrainian IT jobs; public RSS feed."),
     "dou": Provider("DOU", ("UA",), "https://jobs.dou.ua/", note="Ukrainian IT jobs; public RSS feed."),
     "remotive": Provider("Remotive", REMOTE, "https://remotive.com/", note="Remote jobs; country follows each job's stated eligibility."),
@@ -93,7 +99,7 @@ PROVIDERS: dict[str, Provider] = {
                        note="Adverts from across US job sites: your roles, then the newest IT jobs. Needs your free "
                             "key from developer.adzuna.com (paste it below); about 72 requests a day, so the key's "
                             "free monthly allowance lasts the whole month."),
-    "linkedin": Provider("LinkedIn public search", ("NO", "US", "DE", "UA"), "https://www.linkedin.com/jobs/",
+    "linkedin": Provider("LinkedIn public search", ("NO", "US", "DE", "UA", "EU"), "https://www.linkedin.com/jobs/",
                          opt_in=True, max_queries=6,
                          note="No login. Slow and polite, but LinkedIn's terms forbid automated access; off until you enable it."),
 }
@@ -101,7 +107,7 @@ DEFAULT_ENABLED = {name: not provider.opt_in for name, provider in PROVIDERS.ite
 # Refreshes keep IT jobs only unless switched off in Settings.
 DEFAULT_IT_ONLY = True
 # Too large for a live "Search job sites" query; refreshes read it.
-REFRESH_ONLY = frozenset({"us_employers"})
+REFRESH_ONLY = frozenset({"us_employers", "eu_employers"})
 # Lists from these providers carry no advert text; descriptions are loaded
 # when a vacancy is opened, and during collection for role matches.
 LAZY_DETAILS = frozenset({"arbeitsagentur", "linkedin", "djinni"})
@@ -253,7 +259,7 @@ def _rss(url: str) -> list[dict]:
 # Remote boards state who may apply. Only explicit regions are interpreted.
 _REGIONS = (
     (re.compile(r"\b(?:worldwide|anywhere|global|world)\b", re.I), REMOTE),
-    (re.compile(r"\b(?:europe|emea|eu|eea|european union)\b", re.I), ("NO", "DE", "UA")),
+    (re.compile(r"\b(?:europe|emea|eu|eea|european union)\b", re.I), ("NO", "DE", "UA", "EU")),
     (re.compile(r"\b(?:americas|north america)\b", re.I), ("US",)),
 )
 
@@ -698,6 +704,49 @@ def _himalayas(query: str, country: str, limit: int, **_) -> list[dict]:
     return jobs[:limit]
 
 
+# Jobicy's regions for the markets it serves; the UK is part of "europe".
+JOBICY_GEOS = ("europe", "usa")
+
+
+def _jobicy(queries: list[str], country: str, limit: int, **_) -> list[dict]:
+    """Jobicy's newest remote jobs per region, then your first searches.
+
+    Its terms ask for a credit and for applications to go to the job's own
+    Jobicy page, so every vacancy links there.
+    """
+    jobs, seen = [], set()
+    requests = [{"geo": geo, "count": 100} for geo in JOBICY_GEOS]
+    requests += [{"geo": geo, "tag": query, "count": 50} for query in queries[:4] for geo in JOBICY_GEOS]
+    for index, params in enumerate(requests):
+        if index:
+            time.sleep(REQUEST_PAUSE)
+        data = _json("https://jobicy.com/api/jobs?" + urlencode(params), respect_robots=True)
+        items = data.get("jobs") if isinstance(data, dict) else None
+        if items is None and isinstance(data, dict) and data.get("jobCount") == 0:
+            items = []
+        if not isinstance(items, list):
+            raise SourceError("Jobicy returned an unexpected response.")
+        for item in items:
+            if not isinstance(item, dict) or not item.get("id") or not _plain(item.get("jobTitle")):
+                continue
+            if str(item["id"]) in seen:
+                continue
+            link = _link(item.get("url"), "https://jobicy.com/")
+            if not link:
+                continue
+            seen.add(str(item["id"]))
+            kinds = item.get("jobType") if isinstance(item.get("jobType"), list) else []
+            job = _job(title=_plain(item.get("jobTitle")), company=_plain(item.get("companyName")) or "Employer not named",
+                       description=_plain(item.get("jobDescription") or item.get("jobExcerpt")), source="jobicy",
+                       source_id=str(item["id"]), source_url=link, apply_url=link,
+                       employment_type=", ".join(kind for kind in kinds if isinstance(kind, str)),
+                       published_at=_plain(item.get("pubDate")))
+            jobs.append(_remote_job(job, _plain(item.get("jobGeo")) or "Worldwide"))
+            if item.get("jobLevel"):
+                job["raw_json"]["seniority"] = _plain(item.get("jobLevel"))
+    return jobs
+
+
 def _hackernews(queries: list[str], country: str, limit: int) -> list[dict]:
     from .hackernews import fetch
     return fetch()
@@ -705,7 +754,7 @@ def _hackernews(queries: list[str], country: str, limit: int) -> list[dict]:
 
 _SEARCHERS = {"arbeitsagentur": _arbeitsagentur, "djinni": _djinni, "dou": _dou,
               "remotive": _remotive, "himalayas": _himalayas}
-_FEEDS = {"arbeitnow": _arbeitnow, "remoteok": _remoteok, "hackernews": _hackernews}
+_FEEDS = {"arbeitnow": _arbeitnow, "remoteok": _remoteok, "hackernews": _hackernews, "jobicy": _jobicy}
 
 
 @dataclass
@@ -807,10 +856,11 @@ def search_provider(name: str, queries: list[str], country: str = "", *, limit_p
                 adzuna.search(run, queries, credentials, state, budget=request_budget, deadline=deadline, progress=progress,
                               it_only=it_only,
                               keep=lambda run, jobs, tags: _keep(run, jobs, tags, "US", seen))
-        elif name == "us_employers":
+        elif name in {"us_employers", "eu_employers"}:
             from . import employer_pack
+            options = {} if name == "us_employers" else {"pack": name}
             employer_pack.collect(run, tags, state, skip=skip_boards, deadline=deadline, progress=progress,
-                                  keep=lambda run, jobs, tags: _keep(run, jobs, tags, "", seen))
+                                  keep=lambda run, jobs, tags: _keep(run, jobs, tags, "", seen), **options)
         elif name == "arbeitnow":
             newest = int(state.get("arbeitnow_newest") or 0)
             found = _arbeitnow(queries, country, limit_per_query, newest=newest, max_pages=(10 if not newest else 5) if broad else 3)

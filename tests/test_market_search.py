@@ -92,9 +92,9 @@ class ProviderParsingTests(unittest.TestCase):
         self.assertEqual((second["company"], second["location"]), ("Fixture", "Львів, Ukraine"))
 
     def test_remote_eligibility_is_read_only_from_explicit_regions(self):
-        self.assertEqual(market._remote_countries("Europe"), ["NO", "DE", "UA"])
+        self.assertEqual(market._remote_countries("Europe"), ["NO", "DE", "UA", "EU"])
         self.assertEqual(market._remote_countries("USA only"), ["US"])
-        self.assertEqual(market._remote_countries("Worldwide"), ["NO", "US", "DE", "UA"])
+        self.assertEqual(market._remote_countries("Worldwide"), ["NO", "US", "DE", "UA", "EU"])
         self.assertEqual(market._remote_countries("China"), [])
 
     def test_one_failing_query_does_not_hide_the_others(self):

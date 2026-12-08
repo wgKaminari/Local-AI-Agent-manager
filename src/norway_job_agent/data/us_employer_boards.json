@@ -13,15 +13,6 @@
   },
   {
    "type": "greenhouse",
-   "board": "abnormalsecurity",
-   "name": "Abnormal",
-   "observed": {
-    "jobs": 83,
-    "US": 51
-   }
-  },
-  {
-   "type": "greenhouse",
    "board": "adyen",
    "name": "Adyen",
    "observed": {
@@ -325,13 +316,11 @@
    }
   },
   {
-   "type": "greenhouse",
+   "type": "ashby",
    "board": "cribl",
    "name": "Cribl",
    "observed": {
-    "jobs": 72,
-    "US": 39,
-    "DE": 1
+    "jobs": 72
    }
   },
   {
@@ -1484,15 +1473,6 @@
   },
   {
    "type": "greenhouse",
-   "board": "xai",
-   "name": "xAI",
-   "observed": {
-    "jobs": 307,
-    "US": 283
-   }
-  },
-  {
-   "type": "greenhouse",
    "board": "yugabyte",
    "name": "YugabyteDB",
    "observed": {
@@ -1527,16 +1507,6 @@
     "US": 158,
     "DE": 14,
     "NO": 1
-   }
-  },
-  {
-   "type": "lever",
-   "board": "aircall",
-   "name": "Aircall",
-   "observed": {
-    "jobs": 77,
-    "US": 22,
-    "DE": 6
    }
   },
   {
@@ -1965,16 +1935,6 @@
    "observed": {
     "jobs": 8,
     "US": 6
-   }
-  },
-  {
-   "type": "ashby",
-   "board": "cursor",
-   "name": "Cursor",
-   "observed": {
-    "jobs": 133,
-    "US": 91,
-    "DE": 1
    }
   },
   {

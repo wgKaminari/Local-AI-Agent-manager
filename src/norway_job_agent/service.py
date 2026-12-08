@@ -457,7 +457,7 @@ def _submit_market(data_dir: Path, pool, settings: dict, profile: dict, country:
         # remote boards and LinkedIn cover all your countries in one run.
         code = served[0] if len(market.PROVIDERS[name].countries) == 1 else country
         budget = _DETAIL_BUDGET.get(name, 0) if collection_detail else 0
-        if name == "us_employers":
+        if name in {"us_employers", "eu_employers"}:
             options = {"skip_boards": employer_pack.configured_keys(settings["sources"])}
         rows.append(("market", market.PROVIDERS[name].name, pool.submit(
             market.search_provider, name, queries_for(code), code, role_terms=_role_terms_for(profile, code),
