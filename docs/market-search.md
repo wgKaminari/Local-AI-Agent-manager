@@ -255,3 +255,48 @@ stays a small share of a much larger market: the big US job sites forbid
 automated collection, so US coverage grows mainly through Adzuna's IT
 category once a key is added. Djinni's feed does not name the employer, so a
 Ukrainian job posted on both Djinni and DOU can still count twice.
+
+## 0.12.0: Europe
+
+"Europe" is a new region next to Norway, Germany, Ukraine and the USA: the
+EU, the EEA, the UK, Switzerland and the Western Balkans. Its view also lists
+Norway and Germany, which keep their own markets and views. A vacancy is
+placed in Europe when its location names a European country or city
+(Amsterdam, London, Kraków, Zürich…), when structured data gives a European
+ISO country code (NL, GB, PL…; in free text "IT" or "ES" are ordinary words),
+or when a remote job is open to "Europe", "EMEA" or "EU". American namesakes
+keep their state: Paris, TX and Poland, OH are in the USA.
+
+Job sites serving Europe:
+
+* **Jobicy** (new, on by default): remote jobs for Europe and the USA through
+  its free public API, newest first and for your first four searches. Its
+  terms ask for a credit and for applications to go to the job's Jobicy page,
+  so every vacancy links there.
+* **European tech employers** (new, on by default), below.
+* Arbeitnow, Remotive, Remote OK, Himalayas, Hacker News and the opt-in
+  LinkedIn public search (location "European Union") now serve Europe too.
+
+The source library adds 67 European employers (53 with a verified automatic
+collector) and 22 European job boards (EURES, EuroTechJobs, Landing.jobs,
+Just Join IT, No Fluff Jobs, jobs.ch, karriere.at, Platsbanken, Jobindex,
+Duunitori and others) for research, alerts and manual import.
+
+## European tech employers
+
+67 public career boards of European tech companies (Greenhouse, Lever and
+Ashby), shipped in `data/eu_employer_boards.json` and read like the US pack:
+whole boards, each at most once a day, skipping boards you configured
+yourself. On 8 December 2026 they listed 4,452 postings, 2,489 of them in
+Europe outside Norway and Germany, 984 in Germany and 44 in Norway: Monzo,
+N26, Celonis, Wolt, SumUp, Deliveroo, Doctolib, Alan, Qonto, Helsing, n8n,
+ICEYE, Enpal, Legora, Lovable, Faculty, Intercom, Flix, Mollie and others.
+Boards in the US pack are not repeated.
+
+### Workday back-off
+
+Workday career sites refuse bursts of requests with HTTP 429. When one does,
+the remaining Workday boards of that refresh are not asked, and Workday
+boards wait 20 hours. The report states this once instead of listing one
+failure per board. The app never disguises itself as a browser to get around
+a refusal.

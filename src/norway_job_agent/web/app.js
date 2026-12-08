@@ -38,6 +38,7 @@ const paths = {
   phone: 'M7 2h10v20H7Z M11 18h2',
   chat: 'M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12Z',
   copy: 'M9 9h11v11H9Z M5 15H4V4h11v1',
+  auto: 'M22 2 11 13 M22 2l-7 20-4-9-9-4Z',
   send: 'M22 2 11 13 M22 2l-7 20-4-9-9-4Z'
 };
 const icon = name => `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${paths[name]||paths.file}"/></svg>`;
@@ -99,6 +100,8 @@ const S = {
   chatPending: null,
   aiModels: {},
   mail: null,  // applications found in your mail
+  auto: null,  // auto-apply rules, queue and activity
+  autoPreview: null,
   mailDays: 365,
   emailUnread: []  // job-alert emails the rules could not read
 };
@@ -107,6 +110,7 @@ const titles = {
   'for-you': ['For you', 'Target and related roles that fit your experience.'],
   saved: ['Saved', 'Opportunities you bookmarked.'],
   applications: ['Applications', 'Everything you are preparing or have sent.'],
+  auto: ['Auto-apply', 'Your rules pick vacancies, AI prepares the applications, you decide what is sent.'],
   chat: ['AI chat', 'Ask about vacancies, applications, interviews and emails.'],
   profile: ['Profile & writing', 'The facts and voice your AI writes from. Used only after you save.'],
   sources: ['Source library', 'Employers and job boards you can collect from.'],
@@ -445,13 +449,14 @@ function shell() {
     ['for-you', 'For you', 'spark'],
     ['saved', 'Saved', 'saved'],
     ['applications', 'Applications', 'applications'],
+    ['auto', 'Auto-apply', 'send'],
     ['chat', 'AI chat', 'chat'],
     ['profile', 'Profile & writing', 'profile'],
     ['sources', 'Source library', 'sources'],
     ['mail', 'Job alerts', 'mail'],
     ['settings', 'Settings & activity', 'settings']
   ];
-  $('#app').innerHTML = `<div class="shell ${REMOTE?'remote':''} ${sidebarCollapsed()?'collapsed':''}"><aside class="sidebar"><div class="brand"><span class="brand-mark">J</span><span class="brand-copy">Job Agent</span>${button(icon('sidebar'),'toggle-sidebar','icon-only quiet sidebar-toggle',`aria-label="${sidebarCollapsed()?'Expand':'Collapse'} side panel" title="${sidebarCollapsed()?'Expand':'Collapse'} side panel (Ctrl B)"`)}${button(icon('sun'),'theme','icon-only quiet','aria-label="Switch light or dark theme" title="Switch theme (Ctrl Shift L)"')}${button(icon('help'),'help','icon-only quiet','aria-label="Help and shortcuts" title="Help and shortcuts"')}</div>${button(icon('search')+'<span>Quick actions</span><kbd>Ctrl K</kbd>','commands','command-trigger','aria-label="Quick actions" title="Quick actions (Ctrl K)"')}<label class="country-control" title="Search country">${icon('globe')}<select id="country" aria-label="Search country" ${S.settingsBusy?'disabled':''}>${options(Object.entries(S.boot.countries),S.country,'All countries')}</select></label><nav aria-label="Main navigation">${nav.map(([id,label,i],n)=>`${n===5?'<div class="nav-label">You</div>':''}<button class="nav-item ${id===S.view?'active':''}" data-view="${id}" title="${label}" aria-label="${label}" ${id===S.view?'aria-current="page"':''}>${icon(i)}<span>${label}</span></button>`).join('')}<button class="nav-item nav-more ${['chat','profile','sources','mail','settings'].includes(S.view)?'active':''}" data-action="more-menu" title="More" aria-label="More">${icon('more')}<span>More</span></button></nav><div class="sidebar-bottom">${refreshCard()}</div></aside><div class="workspace"><main id="main" tabindex="-1" class="page ${isDiscovery()?'discovery':''} ${S.view==='chat'?'chat-view':''}"></main><footer class="statusbar"><div id="task-status" class="task-indicator" role="status" aria-live="polite"></div><div class="hints" aria-hidden="true"><span><kbd>J</kbd><kbd>K</kbd>move</span><span><kbd>/</kbd>search</span><span><kbd>Ctrl K</kbd>actions</span><span><kbd>Ctrl S</kbd>save</span></div><span class="right">${esc(aiShort())} · you review every application</span></footer></div></div>`;
+  $('#app').innerHTML = `<div class="shell ${REMOTE?'remote':''} ${sidebarCollapsed()?'collapsed':''}"><aside class="sidebar"><div class="brand"><span class="brand-mark">J</span><span class="brand-copy">Job Agent</span>${button(icon('sidebar'),'toggle-sidebar','icon-only quiet sidebar-toggle',`aria-label="${sidebarCollapsed()?'Expand':'Collapse'} side panel" title="${sidebarCollapsed()?'Expand':'Collapse'} side panel (Ctrl B)"`)}${button(icon('sun'),'theme','icon-only quiet','aria-label="Switch light or dark theme" title="Switch theme (Ctrl Shift L)"')}${button(icon('help'),'help','icon-only quiet','aria-label="Help and shortcuts" title="Help and shortcuts"')}</div>${button(icon('search')+'<span>Quick actions</span><kbd>Ctrl K</kbd>','commands','command-trigger','aria-label="Quick actions" title="Quick actions (Ctrl K)"')}<label class="country-control" title="Search country">${icon('globe')}<select id="country" aria-label="Search country" ${S.settingsBusy?'disabled':''}>${options(Object.entries(S.boot.countries),S.country,'All countries')}</select></label><nav aria-label="Main navigation">${nav.map(([id,label,i],n)=>`${n===6?'<div class="nav-label">You</div>':''}<button class="nav-item ${id===S.view?'active':''}" data-view="${id}" title="${label}" aria-label="${label}" ${id===S.view?'aria-current="page"':''}>${icon(i)}<span>${label}</span></button>`).join('')}<button class="nav-item nav-more ${['auto','chat','profile','sources','mail','settings'].includes(S.view)?'active':''}" data-action="more-menu" title="More" aria-label="More">${icon('more')}<span>More</span></button></nav><div class="sidebar-bottom">${refreshCard()}</div></aside><div class="workspace"><main id="main" tabindex="-1" class="page ${isDiscovery()?'discovery':''} ${S.view==='chat'?'chat-view':''}"></main><footer class="statusbar"><div id="task-status" class="task-indicator" role="status" aria-live="polite"></div><div class="hints" aria-hidden="true"><span><kbd>J</kbd><kbd>K</kbd>move</span><span><kbd>/</kbd>search</span><span><kbd>Ctrl K</kbd>actions</span><span><kbd>Ctrl S</kbd>save</span></div><span class="right">${esc(aiShort())} · you decide what is sent</span></footer></div></div>`;
   renderPage();
   updateStatus();
 }
@@ -503,6 +508,7 @@ function renderPage() {
   else if (S.view === 'profile') renderProfile();
   else if (S.view === 'sources') renderSources();
   else if (S.view === 'settings') renderSettings();
+  else if (S.view === 'auto') renderAuto();
   else renderMail();
 }
 
@@ -1132,7 +1138,7 @@ function renderSettings() {
   const settings = S.settingsDraft || S.boot.settings;
   $('#main').insertAdjacentHTML('beforeend', `<div class="content-width">${aiPanel(settings)}
   ${jobSitesPanel(settings)}<section class="panel"><div class="panel-title"><div><h2>Connected job sources</h2><p>${S.boot.settings.sources.length} configured. One refresh collects every target country; the country switch only filters what you see.</p></div>${button('Browse library','go-sources')}</div><div class="table-wrap"><table><thead><tr><th>Source</th><th>Countries</th><th>Action</th></tr></thead><tbody>${settings.sources.map((s,i)=>`<tr><td>${esc(s.name||s.board||cap(s.type))}<span class="sub">${esc(s.type)}</span></td><td>${esc(s.countries?.join(', ')||(s.type==='nav'?'NO':'Any'))}</td><td>${button('Remove','remove-source','quiet',`data-source-index="${i}"`)}</td></tr>`).join('')}</tbody></table></div><details class="evidence"><summary>Advanced source configuration</summary><p>Edit the source array for custom boards, locations or limits. Invalid changes are rejected when you save.</p><textarea id="sources-json" rows="10" aria-label="Advanced sources JSON">${esc(S.sourcesText??JSON.stringify(settings.sources,null,2))}</textarea></details><div class="savebar"><small>${S.settingsDirty?'Unsaved settings':'Changes apply after saving.'}</small>${button('Save settings','save-settings','primary')}</div></section>
-  ${quickMarksPanel()}${phonePanel()}<section class="panel"><div class="panel-title"><div><h2>Collection activity</h2><p>See what was collected and which sources need attention.</p></div>${button('Find opportunities','collect')}</div>${collectionReport()}</section><section class="panel"><div class="panel-title"><div><h2>Desktop app</h2><p>Open Job Agent from the ${LINUX ? 'applications menu' : 'Start menu'} or desktop like any other program: its own icon, no console window, and only one window at a time.</p></div></div><p class="evidence">The app runs entirely on this computer. Your profile, database, notes and drafts stay in your private data folder.</p><div class="section-actions">${REMOTE?'':button(LINUX ? 'Add to applications menu & desktop' : 'Add Start menu & desktop shortcuts','create-shortcuts','primary')}${button('Switch theme','theme')}${button('Keyboard shortcuts','help')}</div></section>${updatesPanel()}</div>`);
+  ${palettePanel()}${quickMarksPanel()}${phonePanel()}<section class="panel"><div class="panel-title"><div><h2>Collection activity</h2><p>See what was collected and which sources need attention.</p></div>${button('Find opportunities','collect')}</div>${collectionReport()}</section><section class="panel"><div class="panel-title"><div><h2>Desktop app</h2><p>Open Job Agent from the ${LINUX ? 'applications menu' : 'Start menu'} or desktop like any other program: its own icon, no console window, and only one window at a time.</p></div></div><p class="evidence">The app runs entirely on this computer. Your profile, database, notes and drafts stay in your private data folder.</p><div class="section-actions">${REMOTE?'':button(LINUX ? 'Add to applications menu & desktop' : 'Add Start menu & desktop shortcuts','create-shortcuts','primary')}${button('Switch theme','theme')}${button('Keyboard shortcuts','help')}</div></section>${updatesPanel()}</div>`);
   loadPhonePanel();
 }
 
@@ -1180,7 +1186,7 @@ function renderAiPanel() {
   const panel = $('#ai-panel');
   if (panel) panel.outerHTML = aiPanel(S.settingsDraft || S.boot.settings);
   const right = $('.statusbar .right');
-  if (right) right.textContent = aiShort() + ' · you review every application';
+  if (right) right.textContent = aiShort() + ' · you decide what is sent';
 }
 
 function aiConsent(p) {
@@ -1362,6 +1368,28 @@ function replyDialog(jobId) {
     button('Close', 'close-modal') + button(icon('spark') + ' Draft reply', 'generate-reply', 'primary button-icon', job ? `data-job-id="${job.id}"` : ''));
 }
 
+// Color styles: [id, name, description]. Colors and swatches live in app.css.
+const PALETTES = [
+  ['amber', 'Amber', 'The original warm look'],
+  ['ocean', 'Ocean', 'Calm blue'],
+  ['forest', 'Forest', 'Deep green'],
+  ['violet', 'Violet', 'Bright purple'],
+  ['rose', 'Rose', 'Warm red-pink'],
+  ['teal', 'Teal', 'Fresh blue-green'],
+  ['graphite', 'Graphite', 'Monochrome, no color'],
+  ['nord', 'Nord', 'Cool blue-grey surfaces']
+];
+
+function applyPalette(id) {
+  if (!id || id === 'amber') delete document.body.dataset.palette;
+  else document.body.dataset.palette = id;
+}
+
+function palettePanel() {
+  const current = S.boot.appearance?.palette || 'amber';
+  return `<section class="panel"><div class="panel-title"><div><h2>Color style</h2><p>The accent color of buttons, highlights and focus rings, in both light and dark mode. Nord also tints the page.</p></div>${pill(PALETTES.find(p => p[0] === current)?.[1] || 'Amber')}</div><div class="palette-grid">${PALETTES.map(([id, name, note]) => `<button type="button" class="palette-choice" data-action="palette" data-palette="${id}" aria-pressed="${id === current}"><span class="palette-swatches swatch-${id}"><span></span><span></span><span></span></span><strong>${esc(name)}</strong><small>${esc(note)}</small></button>`).join('')}</div></section>`;
+}
+
 function quickMarksPanel() {
   const chosen = quickMarks();
   return `<section class="panel"><div class="panel-title"><div><h2>Quick marks</h2><p>One-click buttons on every vacancy in the lists, so you can mark one without opening it. Click a lit mark again to undo it. Choose up to four.</p></div>${pill(chosen.length + ' chosen')}</div><div class="mark-options">${orderedStatuses.filter(stage => stage !== 'new').map(stage => `<label class="check-row"><input type="checkbox" data-quick-mark="${stage}" ${chosen.includes(stage) ? 'checked' : ''}> ${cap(stage)}</label>`).join('')}</div></section>`;
@@ -1403,6 +1431,85 @@ function collectionReport() {
   const r = S.boot.collection;
   if (!r) return '<div class="notice">No collection yet. Add sources, choose a country and find opportunities.</div>';
   return `<p class="evidence">${esc(r.country?S.boot.countries[r.country]:'Country not recorded / all countries')}${r.started_at?' · '+esc(new Date(r.started_at).toLocaleString()):''}. Counts describe collection, before your role and experience filters.</p><div class="tags">${pill(`${r.created||0} new`,'green')}${pill(`${r.updated||0} updated`)}${pill(`${r.withdrawn||0} withdrawn`)}</div>${(r.sources||[]).map(s=>`<div class="activity-item"><strong>${esc(s.source?.name||s.source?.board||cap(s.source?.type)||'Source')}</strong> ${pill(s.ok?(s.has_more?'Scan limit reached':'Checked'):'Needs attention',s.ok&&!s.has_more?'green':'amber')}<p>${esc(s.error||s.coverage||`${s.created||0} new, ${s.updated||0} updated.`)}</p>${s.fetched!=null?`<small>${s.fetched} read · ${s.matched??((s.created||0)+(s.updated||0))} in geographic scope · ${s.unknown_country||0} with unknown country · ${s.created||0} new · ${s.updated||0} refreshed</small>`:''}</div>`).join('')}`;
+}
+
+// --- Auto-apply -------------------------------------------------------------
+const AUTO_STATUS = {
+  ready: ['Ready to send', 'green'], needs_input: ['Needs your input', 'amber'], sent: ['Sent', 'blue'],
+  uncertain: ['Sent, unconfirmed', 'amber'], failed: ['Failed', 'red'], dismissed: ['Dismissed', '']
+};
+const STAGE_NAMES = ['new', 'saved', 'preparing', 'ready', 'applied', 'interview', 'rejected', 'archived'];
+
+function autoRulesFromForm() {
+  const r = {...(S.auto?.rules || {})};
+  const list = id => ($('#' + id)?.value || '').split(/[\n,;]/).map(x => x.trim()).filter(Boolean);
+  const num = id => Number($('#' + id)?.value || 0);
+  r.enabled = $('#auto-enabled').checked;
+  r.mode = $('#auto-mode').value;
+  r.min_score = num('auto-min-score');
+  r.posted_days = num('auto-posted');
+  r.max_per_run = num('auto-per-run');
+  r.max_sends_per_day = num('auto-per-day');
+  r.countries = $$('[data-auto-country]').filter(x => x.checked).map(x => x.dataset.autoCountry);
+  r.stages = $$('[data-auto-stage]').filter(x => x.checked).map(x => x.dataset.autoStage);
+  r.experience = $$('[data-auto-exp]').filter(x => x.checked).map(x => x.dataset.autoExp);
+  r.title_include = list('auto-include');
+  r.title_exclude = list('auto-exclude');
+  r.companies_exclude = list('auto-companies');
+  r.remote_only = $('#auto-remote').checked;
+  r.recommended_only = $('#auto-recommended').checked;
+  r.prepare_answers = $('#auto-answers').checked;
+  r.run_after_refresh = $('#auto-after-refresh').checked;
+  return r;
+}
+
+function renderAuto() {
+  if (S.auto === null) {
+    $('#main').insertAdjacentHTML('beforeend', '<div class="content-width"><p class="evidence">Loading…</p></div>');
+    api('/auto-apply').then(result => {
+      S.auto = result;
+      if (S.view === 'auto') renderPage();
+    }).catch(err => toast(err.message, true));
+    return;
+  }
+  const a = S.auto, r = a.rules;
+  const check = (attr, value, on, label) => `<label class="check-row"><input type="checkbox" ${attr}="${esc(value)}" ${on ? 'checked' : ''}> ${esc(label)}</label>`;
+  const num = (id, label, value, min, max, hint) => `<label class="field compact"><span>${esc(label)}</span><input type="number" id="${id}" min="${min}" max="${max}" value="${esc(value)}">${hint ? `<small>${esc(hint)}</small>` : ''}</label>`;
+  const area = (id, label, value, hint) => `<label class="field"><span>${esc(label)}</span><textarea id="${id}" rows="2">${esc((value || []).join('\n'))}</textarea><small>${esc(hint)}</small></label>`;
+  const countries = Object.entries(S.boot.countries).map(([code, name]) => check('data-auto-country', code, r.countries.includes(code), name)).join('');
+  const stages = STAGE_NAMES.map(s => check('data-auto-stage', s, r.stages.includes(s), cap(s))).join('');
+  const exp = [['fits', 'Fits my experience'], ['stretch', 'Stretch (up to a year more)'], ['above', 'Above my experience']].map(([k, l]) => check('data-auto-exp', k, r.experience.includes(k), l)).join('');
+  const sendWarn = r.mode === 'send' ? `<div class="notice warn"><strong>Automatic sending is on.</strong> Applications on simple employer forms are submitted without your review, up to ${r.max_sends_per_day} a day. AI can make mistakes under your name: check your profile facts first. Applicant systems, logins, CAPTCHAs, uploads and questions that need your own decision always wait for you.</div>` : '';
+  const counts = a.counts || {};
+  const tiles = ['ready', 'needs_input', 'sent', 'failed'].map(k => `<div class="fit"><small>${AUTO_STATUS[k][0]}</small><strong>${counts[k] || 0}</strong></div>`).join('');
+  const preview = S.autoPreview ? `<div class="notice"><strong>${S.autoPreview.count} vacanc${S.autoPreview.count === 1 ? 'y matches' : 'ies match'} these rules now.</strong>${S.autoPreview.jobs.length ? '<ul class="auto-preview">' + S.autoPreview.jobs.map(j => `<li>${esc(j.title)} · ${esc(j.company)} <small>${esc(j.location)}${j.score != null ? ' · ' + j.score + '%' : ''}</small></li>`).join('') + '</ul>' : ''}</div>` : '';
+  const items = (a.items || []).filter(i => i.status !== 'dismissed' || S.autoShowDismissed);
+  const rows = items.map(i => {
+    const [label, tone] = AUTO_STATUS[i.status] || [cap(i.status || ''), ''];
+    const notes = [...(i.missing?.length ? ['Needs your answer: ' + i.missing.slice(0, 3).join('; ') + (i.missing.length > 3 ? '…' : '')] : []), ...(i.notes || []), ...(i.error ? [i.error] : [])];
+    const actions = [button('Open', 'open-job', 'quiet', `data-job-id="${i.job_id}"`),
+      ...(['ready', 'needs_input'].includes(i.status) ? [button('I sent it', 'auto-item', 'quiet', `data-job-id="${i.job_id}" data-status="sent"`), button('Dismiss', 'auto-item', 'quiet', `data-job-id="${i.job_id}" data-status="dismissed"`)] : []),
+      ...(i.status === 'dismissed' ? [button('Restore', 'auto-item', 'quiet', `data-job-id="${i.job_id}" data-status="ready"`)] : [])].join('');
+    return `<tr><td>${esc(i.title)}<span class="sub">${esc(i.company)} · ${esc(i.location || '')}${i.score != null ? ' · ' + i.score + '%' : ''}</span>${notes.length ? `<small class="auto-notes">${esc(notes.join(' · '))}</small>` : ''}</td><td>${pill(label, tone)}<span class="sub">${esc(ago(i.updated_at))}</span></td><td class="row">${actions}</td></tr>`;
+  }).join('');
+  const queue = rows ? `<div class="table-wrap"><table><thead><tr><th>Vacancy</th><th>Status</th><th>Actions</th></tr></thead><tbody>${rows}</tbody></table></div>` : `<div class="empty"><div class="empty-icon">${icon('send')}</div><h2>Nothing prepared yet</h2><p>Set your rules, then choose Run now, or switch auto-apply on to run after every refresh.</p></div>`;
+  const log = (a.log || []).slice(0, 12).map(l => `<li><small>${esc(new Date(l.at).toLocaleString())}</small> ${esc(l.message)}</li>`).join('');
+  $('#main').insertAdjacentHTML('beforeend', `<div class="content-width">
+  <section class="panel"><div class="panel-title"><div><h2>Ready to send</h2><p>Prepared applications wait here. Open one to check the cover letter and answers, then use Review &amp; send or the employer's site.</p></div>${pill(r.enabled ? 'On' : 'Off', r.enabled ? 'green' : '')}</div><div class="mail-stats">${tiles}</div><div class="section-actions">${button(icon('spark') + ' Run now', 'auto-run', 'primary button-icon')}${button(S.autoShowDismissed ? 'Hide dismissed' : 'Show dismissed', 'auto-dismissed', 'quiet')}</div>${queue}</section>
+  <section class="panel"><div class="panel-title"><div><h2>Rules</h2><p>Only vacancies matching every rule are prepared. Writing uses ${esc(aiName())}; only your saved profile facts are used.</p></div></div>
+  <label class="check-row"><input type="checkbox" id="auto-enabled" ${r.enabled ? 'checked' : ''}> <strong>Auto-apply is on</strong></label>
+  <label class="check-row"><input type="checkbox" id="auto-after-refresh" ${r.run_after_refresh ? 'checked' : ''}> Run after every refresh (Find opportunities)</label>
+  <label class="field compact"><span>What auto-apply does</span><select id="auto-mode">${options([['prepare', 'Prepare only — I review and send'], ['send', 'Prepare and send simple forms automatically']], r.mode)}</select></label>${sendWarn}
+  <div class="form-grid">${num('auto-min-score', 'Lowest match %', r.min_score, 0, 100, '')}${num('auto-posted', 'Posted within (days)', r.posted_days, 0, 365, '0 means any age')}${num('auto-per-run', 'Prepared per run', r.max_per_run, 1, 25, 'Local AI takes a few minutes each')}${num('auto-per-day', 'Sent automatically per day', r.max_sends_per_day, 0, 50, 'Send mode only')}</div>
+  <h3>Regions</h3><p class="evidence">None selected means all your target countries.</p><div class="check-grid">${countries}</div>
+  <h3>Stages</h3><div class="check-grid">${stages}</div>
+  <h3>Experience</h3><div class="check-grid">${exp}</div>
+  <div class="form-grid">${area('auto-include', 'Titles to include', r.title_include, 'One per line. Empty means every title your matching recommends.')}${area('auto-exclude', 'Titles to skip', r.title_exclude, 'For example: Senior, Lead, Principal')}${area('auto-companies', 'Companies to skip', r.companies_exclude, 'For example companies you already applied to')}</div>
+  <label class="check-row"><input type="checkbox" id="auto-recommended" ${r.recommended_only ? 'checked' : ''}> Only target and related roles (For you)</label>
+  <label class="check-row"><input type="checkbox" id="auto-remote" ${r.remote_only ? 'checked' : ''}> Remote jobs only</label>
+  <label class="check-row"><input type="checkbox" id="auto-answers" ${r.prepare_answers ? 'checked' : ''}> Also read and answer the application questions</label>
+  ${preview}<div class="savebar"><small>Preview shows what the rules pick now; nothing is written until you run.</small>${button('Preview matches', 'auto-preview')}${button('Save rules', 'auto-save', 'primary')}</div></section>
+  <section class="panel"><div class="panel-title"><div><h2>Activity</h2><p>Sent today automatically: ${a.sent_today || 0}. Stages are never changed for you: mark a vacancy Applied once the employer confirms.</p></div></div>${log ? `<ul class="activity-log">${log}</ul>` : '<p class="evidence">No runs yet.</p>'}</section></div>`);
 }
 
 function renderMail() {
@@ -1844,6 +1951,46 @@ function toggleTheme() {
   }).catch(err => toast('Theme changed for this session. ' + err.message, true));
 }
 async function action(name, el) {
+  if (name === 'palette') {
+    const id = el.dataset.palette;
+    applyPalette(id);
+    S.boot.appearance = await api('/appearance', {method: 'PUT', body: {palette: id}});
+    if (S.view === 'settings') renderPage();
+    toast(`Color style: ${PALETTES.find(p => p[0] === id)?.[1] || id}.`);
+    return;
+  }
+  if (name === 'auto-save' || name === 'auto-preview') {
+    const rules = autoRulesFromForm();
+    if (name === 'auto-preview') {
+      S.autoPreview = await api('/auto-apply/preview', {method: 'POST', body: rules});
+      S.auto = {...S.auto, rules};
+    } else {
+      S.auto = await api('/auto-apply', {method: 'PUT', body: rules});
+      S.autoPreview = null;
+      toast(rules.enabled ? 'Auto-apply rules saved. It runs after each refresh, or choose Run now.' : 'Auto-apply rules saved. Auto-apply is off.');
+    }
+    renderPage();
+    return;
+  }
+  if (name === 'auto-run') {
+    await task('auto-apply', {}, async result => {
+      S.auto = await api('/auto-apply');
+      if (S.view === 'auto') renderPage();
+      toast(result.selected ? `Auto-apply: ${result.prepared} ready, ${result.needs_input} need your input, ${result.sent} sent, ${result.failed} failed.` : 'No new vacancies match your auto-apply rules right now.');
+    });
+    return;
+  }
+  if (name === 'auto-item') {
+    await api('/auto-apply/items/' + Number(el.dataset.jobId), {method: 'POST', body: {status: el.dataset.status}});
+    S.auto = await api('/auto-apply');
+    renderPage();
+    return;
+  }
+  if (name === 'auto-dismissed') {
+    S.autoShowDismissed = !S.autoShowDismissed;
+    renderPage();
+    return;
+  }
   if (name === 'dismiss-toast') {
     $('#notifications').replaceChildren();
     return;
@@ -1853,7 +2000,7 @@ async function action(name, el) {
     return;
   }
   if (name === 'more-menu') {
-    const views = [['chat', 'AI chat', 'chat'], ['profile', 'Profile & writing', 'profile'], ['sources', 'Source library', 'sources'], ['mail', 'Job alerts', 'mail'], ['settings', 'Settings & activity', 'settings']];
+    const views = [['auto', 'Auto-apply', 'send'], ['chat', 'AI chat', 'chat'], ['profile', 'Profile & writing', 'profile'], ['sources', 'Source library', 'sources'], ['mail', 'Job alerts', 'mail'], ['settings', 'Settings & activity', 'settings']];
     modal('More', `<div class="command-list more-list">${views.map(([view, label, i]) => `<button data-view="${view}" ${view===S.view?'aria-current="page"':''}>${icon(i)}${label}</button>`).join('')}${button(icon('plus')+' Add opportunity','add-job')}${button(icon('sun')+' Switch theme','theme')}${button(icon('help')+' Help','help')}</div>`);
     return;
   }
@@ -2184,7 +2331,13 @@ async function action(name, el) {
       await refreshCoverage();
       if (['discover', 'for-you', 'saved', 'applications'].includes(S.view)) await loadJobs();
       else if (S.view === 'settings') renderPage();
-      toast(`${result.created||0} new opportunities. ${result.sources?.filter(x=>!x.ok).length||0} sources need attention; see Settings & activity.${result.removed?` ${result.removed.toLocaleString()} long-closed vacancies cleaned up.`:''}`);
+      const auto = result.auto_apply && !result.auto_apply.skipped ? result.auto_apply : null;
+      if (auto) {
+        S.auto = null;
+        if (S.view === 'auto') renderPage();
+      }
+      const autoNote = auto ? (auto.error ? ` Auto-apply could not run: ${auto.error}` : ` Auto-apply prepared ${(auto.prepared||0) + (auto.needs_input||0)}${auto.sent ? ` and sent ${auto.sent}` : ''}.`) : '';
+      toast(`${result.created||0} new opportunities. ${result.sources?.filter(x=>!x.ok).length||0} sources need attention; see Settings & activity.${result.removed?` ${result.removed.toLocaleString()} long-closed vacancies cleaned up.`:''}${autoNote}`);
     });
     return;
   }
@@ -2799,6 +2952,7 @@ async function boot() {
     S.theme = (REMOTE && local.get(THEME_KEY)) || S.boot.appearance?.theme || 'light';
     await refreshCoverage();
     document.body.dataset.theme = S.theme;
+    applyPalette(S.boot.appearance?.palette);
     shell();
     await loadJobs();
     if (S.boot.update_check) setTimeout(autoCheckUpdates, 4000);

@@ -238,7 +238,9 @@ class BrowserApplicationSession:
     exclusively for an explicit user Send action. A session permits one attempt.
     """
 
-    def __init__(self):
+    def __init__(self, headless=False):
+        # Auto-apply's send mode runs without a window; Review & send shows one.
+        self._headless = bool(headless)
         self._worker = ThreadPoolExecutor(max_workers=1, thread_name_prefix='application-browser')
         self._playwright = self._browser = self._page = None
         self._phase = 'closed'
@@ -302,7 +304,7 @@ class BrowserApplicationSession:
             self._allowed_origin = _origin(form['source_url'])
             self._phase = 'opening'
             self._playwright = sync_playwright().start()
-            self._browser = self._playwright.chromium.launch(headless=False, args=[
+            self._browser = self._playwright.chromium.launch(headless=self._headless, args=[
                 '--no-proxy-server', '--host-resolver-rules=MAP ' + host + ' ' + resolved + ', MAP * ~NOTFOUND'])
             context = self._browser.new_context(java_script_enabled=False, accept_downloads=False, service_workers='block')
             self._page = context.new_page()

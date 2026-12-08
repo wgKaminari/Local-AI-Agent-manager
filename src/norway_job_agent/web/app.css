@@ -2818,3 +2818,67 @@ dialog::backdrop {
 .fit-grid {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr))
 }
+
+/* ---------- Color styles ----------
+   Each style replaces the accent tokens (Nord also the surfaces) in both
+   themes. Text on the accent keeps at least 4.5:1 contrast, and accent text
+   on the page at least 4.5:1. Amber is the original look (no attribute). */
+
+body[data-palette=ocean] { --accent: #2563eb; --accent-hover: #3b74f0; --accent-ink: #ffffff; --accent-text: #1d4ed8; --accent-tint: #e6eefc; --focus: #1d4ed8 }
+body[data-theme=dark][data-palette=ocean] { --accent: #6b9cff; --accent-hover: #8ab0ff; --accent-ink: #0b1020; --accent-text: #9cbcff; --accent-tint: #141c2e; --focus: #6b9cff }
+
+body[data-palette=forest] { --accent: #15803d; --accent-hover: #1a9148; --accent-ink: #ffffff; --accent-text: #166534; --accent-tint: #e3f4e8; --focus: #166534 }
+body[data-theme=dark][data-palette=forest] { --accent: #4ade80; --accent-hover: #6ee79a; --accent-ink: #07130b; --accent-text: #7ee2a3; --accent-tint: #11201a; --focus: #4ade80 }
+
+body[data-palette=violet] { --accent: #7c3aed; --accent-hover: #8b52f0; --accent-ink: #ffffff; --accent-text: #6d28d9; --accent-tint: #efe7fd; --focus: #6d28d9 }
+body[data-theme=dark][data-palette=violet] { --accent: #a78bfa; --accent-hover: #bba5fc; --accent-ink: #120c1f; --accent-text: #c4b1fd; --accent-tint: #1c1530; --focus: #a78bfa }
+
+body[data-palette=rose] { --accent: #e11d48; --accent-hover: #e83a61; --accent-ink: #ffffff; --accent-text: #be123c; --accent-tint: #fde7ec; --focus: #be123c }
+body[data-theme=dark][data-palette=rose] { --accent: #fb7185; --accent-hover: #fd8fa0; --accent-ink: #1f0a0e; --accent-text: #fda4b4; --accent-tint: #2a1218; --focus: #fb7185 }
+
+body[data-palette=teal] { --accent: #0f766e; --accent-hover: #13877e; --accent-ink: #ffffff; --accent-text: #0f766e; --accent-tint: #e0f3f1; --focus: #0f766e }
+body[data-theme=dark][data-palette=teal] { --accent: #2dd4bf; --accent-hover: #5eead4; --accent-ink: #04201c; --accent-text: #7ce9da; --accent-tint: #0f2422; --focus: #2dd4bf }
+
+body[data-palette=graphite] { --accent: #27272a; --accent-hover: #3f3f46; --accent-ink: #ffffff; --accent-text: #27272a; --accent-tint: #eeeeef; --focus: #27272a }
+body[data-theme=dark][data-palette=graphite] { --accent: #e4e4e7; --accent-hover: #f4f4f5; --accent-ink: #111113; --accent-text: #e4e4e7; --accent-tint: #1d1d20; --focus: #e4e4e7 }
+
+body[data-palette=nord] {
+  --chrome: #e9edf3; --bg: #eef1f6; --surface: #ffffff; --raised: #e5e9f0; --hover: #dfe4ec; --input: #ffffff;
+  --line: #d8dee9; --line-strong: #c3cbd8; --ink: #2e3440; --muted: #4c566a; --faint: #5b6577;
+  --accent: #4c6a92; --accent-hover: #5e81ac; --accent-ink: #ffffff; --accent-text: #3f5a7d; --accent-tint: #e3eaf3; --focus: #3f5a7d
+}
+body[data-theme=dark][data-palette=nord] {
+  --chrome: #242933; --bg: #2e3440; --surface: #343a46; --raised: #3b4252; --hover: #434c5e; --input: #2b303b;
+  --line: #3b4252; --line-strong: #4c566a; --ink: #eceff4; --muted: #c0c7d4; --faint: #9aa3b5;
+  --accent: #88c0d0; --accent-hover: #9fd0dd; --accent-ink: #1d2229; --accent-text: #8fc7d6; --accent-tint: #2f3c47; --focus: #88c0d0
+}
+
+.palette-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 10px 0 }
+.palette-choice { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 10px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); text-align: left; cursor: pointer }
+.palette-choice:hover { border-color: var(--line-strong) }
+.palette-choice[aria-pressed=true] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) }
+.palette-swatches { display: flex; gap: 4px }
+.palette-swatches span { width: 22px; height: 22px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, .12) }
+.palette-choice small { color: var(--muted) }
+/* Swatches: light accent, dark accent, page (no inline styles: the CSP forbids them). */
+.swatch-amber span:nth-child(1) { background: #f2b544 } .swatch-amber span:nth-child(2) { background: #f2b544 } .swatch-amber span:nth-child(3) { background: #fafaf9 }
+.swatch-ocean span:nth-child(1) { background: #2563eb } .swatch-ocean span:nth-child(2) { background: #6b9cff } .swatch-ocean span:nth-child(3) { background: #fafaf9 }
+.swatch-forest span:nth-child(1) { background: #15803d } .swatch-forest span:nth-child(2) { background: #4ade80 } .swatch-forest span:nth-child(3) { background: #fafaf9 }
+.swatch-violet span:nth-child(1) { background: #7c3aed } .swatch-violet span:nth-child(2) { background: #a78bfa } .swatch-violet span:nth-child(3) { background: #fafaf9 }
+.swatch-rose span:nth-child(1) { background: #e11d48 } .swatch-rose span:nth-child(2) { background: #fb7185 } .swatch-rose span:nth-child(3) { background: #fafaf9 }
+.swatch-teal span:nth-child(1) { background: #0f766e } .swatch-teal span:nth-child(2) { background: #2dd4bf } .swatch-teal span:nth-child(3) { background: #fafaf9 }
+.swatch-graphite span:nth-child(1) { background: #27272a } .swatch-graphite span:nth-child(2) { background: #e4e4e7 } .swatch-graphite span:nth-child(3) { background: #fafaf9 }
+.swatch-nord span:nth-child(1) { background: #4c6a92 } .swatch-nord span:nth-child(2) { background: #88c0d0 } .swatch-nord span:nth-child(3) { background: #2e3440 }
+
+/* ---------- Auto-apply ---------- */
+.check-grid { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 4px 0 10px }
+.check-grid .check-row { margin: 0 }
+.notice.warn { border-color: color-mix(in srgb, var(--amber) 45%, transparent); background: var(--amber-bg); color: var(--ink) }
+.auto-notes { display: block; margin-top: 4px; color: var(--muted); max-width: 70ch }
+.auto-preview { margin: 6px 0 0; padding-left: 18px }
+.auto-preview li { margin: 2px 0 }
+.activity-log { list-style: none; margin: 0; padding: 0 }
+.activity-log li { padding: 6px 0; border-bottom: 1px solid var(--line) }
+.activity-log li:last-child { border-bottom: 0 }
+.activity-log small { color: var(--faint); margin-right: 6px }
+.pill.red { color: var(--danger); background: var(--danger-bg) }
